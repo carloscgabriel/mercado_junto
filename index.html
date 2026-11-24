@@ -946,24 +946,6 @@
   .play-badge:hover { transform: translateY(-2px); }
   .store-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
   .store-badges .play-badge { width: 240px; box-sizing: border-box; }
-  .store-note { max-width: 520px; margin: 28px auto 0; font-size: 14px; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
-  .store-note a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
-  .store-note a:hover { color: var(--deep); }
-  .testers-dialog { width: min(440px, calc(100vw - 32px)); border: 0; border-radius: 20px; padding: 32px 28px 28px; background: var(--cream); color: var(--ink); box-shadow: 0 24px 60px rgba(19,53,31,0.25); }
-  .testers-dialog::backdrop { background: rgba(19,53,31,0.45); backdrop-filter: blur(4px); }
-  .testers-dialog p { margin: 0 0 12px; font-size: 15px; line-height: 1.6; text-wrap: pretty; }
-  .testers-dialog #testers-title { font-size: 18px; color: var(--forest); }
-  .testers-close { position: absolute; top: 10px; right: 12px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 24px; line-height: 1; cursor: pointer; }
-  .testers-close:hover { background: rgba(0,0,0,0.06); color: var(--ink); }
-  .testers-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-  .testers-btn { flex: 1 1 160px; display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid var(--forest); background: transparent; color: var(--forest); font: inherit; font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
-  .testers-btn:hover { background: rgba(47,107,61,0.08); color: var(--forest); }
-  .testers-btn.primary { background: var(--forest); color: #fff; }
-  .testers-btn.primary:hover { background: var(--deep); color: #fff; }
-  .testers-steps { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 16px; }
-  .testers-steps .testers-btn { width: 100%; }
-  .testers-dialog p.testers-help { margin: 20px 0 0; font-size: 13px; color: var(--muted); }
-  .testers-help a { color: var(--forest); }
   .play-badge .play-icon {
     width: 28px;
     height: 28px;
@@ -982,19 +964,6 @@
     font-size: 18px;
     font-weight: 600;
     margin-top: 2px;
-  }
-  .play-soon {
-    position: absolute;
-    top: -10px;
-    right: -10px;
-    background: var(--sun);
-    color: var(--deep);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 4px 8px;
-    border-radius: 999px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
   }
 
   /* ---- FOOTER ---- */
@@ -1495,10 +1464,6 @@
         <p>Sim. Você continua usando a lista, e as alterações são enviadas quando a conexão volta. Só as fotos de produtos precisam de internet.</p>
       </details>
       <details>
-        <summary>Por que o Android está em acesso antecipado?</summary>
-        <p>A Google exige um período de testes com participantes antes de abrir um app novo para todos na Google Play. Qualquer pessoa pode participar, em três passos, pelo processo oficial da Google Play. O app é o mesmo. <a href="#" data-open-testers="">Veja como entrar</a>.</p>
-      </details>
-      <details>
         <summary>Quem pode usar?</summary>
         <p>Qualquer pessoa com 18 anos ou mais. O app não é destinado a menores de 18 anos.</p>
       </details>
@@ -1517,7 +1482,7 @@
     <h2>Comece ho<span style="font-family: Georgia, 'Times New Roman', serif;">j</span>e. <span style="color: var(--forest);">Grátis, sem anúncios.</span></h2>
     <p class="section-lede">Disponível para Android e iPhone. Sem anúncios, sem assinatura, sem captura de dados além do necessário. Use sozinho ou compartilhe com até 9 pessoas.</p>
     <div class="store-badges">
-    <a href="#" class="play-badge" data-store="android" data-open-testers="">
+    <a href="https://play.google.com/store/apps/details?id=com.mercadojunto.app" class="play-badge" data-store="android" target="_blank" rel="noopener">
       <svg class="play-icon" viewBox="0 0 32 32" fill="none">
         <path d="M5 4l16 12L5 28V4z" fill="#34A853"/>
         <path d="M5 4l16 12-3 2.5L5 4z" fill="#4285F4"/>
@@ -1525,10 +1490,9 @@
         <path d="M21 16l5 3.5-3 2-2-2v-3.5z" fill="#FBBC04"/>
       </svg>
       <div class="play-text">
-        <div class="small">ACESSO ANTECIPADO NA</div>
+        <div class="small">DISPONÍVEL NO</div>
         <div class="big">Google Play</div>
       </div>
-      <span class="play-soon">Participe</span>
     </a>
     <a href="https://apps.apple.com/br/app/id6822913739" class="play-badge" data-store="ios" target="_blank" rel="noopener">
       <svg class="play-icon" viewBox="0 0 24 24" fill="#fff"><path d="M16.37 12.62c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.71-4.13zM13.79 4.98c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.27.68-3 1.54-.66.76-1.23 1.98-1.08 3.15 1.14.09 2.31-.58 3.02-1.44z"></path></svg>
@@ -1538,36 +1502,12 @@
       </div>
     </a>
     </div>
-    <p class="store-note">Android em acesso antecipado: qualquer pessoa pode participar, em três passos. <a href="#" data-open-testers="">Veja como entrar</a>.</p>
     <div class="qr-block">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" role="img" aria-label="QR code para abrir o site no celular" class="qr-svg"><path fill="#fbf7ef" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1a2a23" d="M2 2.5h7m3 0h3m2 0h1m1 0h3m2 0h7m-29 1h1m5 0h1m2 0h2m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m4 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h3m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h7m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h3m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h1m3 0h1m2 0h4m-21 1h1m2 0h1m1 0h2m1 0h2m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1m-24 1h1m3 0h1m2 0h1m1 0h1m1 0h3m2 0h1m4 0h2m2 0h1m2 0h1m-28 1h1m2 0h1m1 0h3m3 0h2m2 0h2m1 0h1m3 0h1m1 0h3m-28 1h1m4 0h1m1 0h1m4 0h2m12 0h2m-28 1h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h4m2 0h1m1 0h2m-27 1h2m4 0h3m1 0h3m2 0h1m1 0h3m-22 1h1m5 0h1m2 0h1m4 0h1m3 0h1m2 0h3m1 0h4m-29 1h3m2 0h1m2 0h1m3 0h3m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m-28 1h2m4 0h2m1 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m1 0h1m2 0h3m1 0h1m2 0h1m-29 1h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h2m1 0h2m2 0h2m-27 1h1m2 0h1m1 0h2m1 0h3m2 0h1m1 0h1m1 0h2m6 0h2m-29 1h1m2 0h2m1 0h3m1 0h7m1 0h7m1 0h1m-19 1h2m3 0h1m2 0h1m2 0h2m3 0h1m1 0h3m-29 1h7m3 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m3 0h5m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m2 0h2m1 0h5m-25 1h1m1 0h3m1 0h1m1 0h1m9 0h2m2 0h6m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h3m4 0h1m4 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h3m4 0h1m-28 1h7m1 0h1m1 0h3m3 0h2m2 0h1m1 0h2m1 0h1m1 0h1"/></svg>
       <p><strong>Está no computador?</strong> Aponte a câmera do celular para o código e baixe o app direto no aparelho.</p>
     </div>
   </section>
 </div>
-<dialog class="testers-dialog" id="testers-dialog" aria-labelledby="testers-title">
-  <button type="button" class="testers-close" aria-label="Fechar" data-close-testers="">×</button>
-  <div class="android-testes">
-    <p id="testers-title"><strong>Android — acesso antecipado.</strong></p>
-    <p>A Google exige um período de testes antes de abrir um app novo para todos na loja. É o processo oficial da Google Play, e o app é o mesmo.</p>
-    <p>Qualquer pessoa pode participar, em três passos. Faça tudo com a <strong>mesma conta Google da Play Store</strong> do seu celular.</p>
-    <ol class="testers-steps">
-      <li>
-        <p><strong>1. Entre no grupo de testadores.</strong> Se aparecer <em>Fazer login</em>, entre primeiro com a sua conta Google. Depois, toque em <em>Participar do grupo</em> e confirme na janela seguinte, sem alterar nada.</p>
-        <a class="testers-btn primary" href="https://groups.google.com/g/mercadojunto-testadores/about" target="_blank" rel="noopener">Entrar no grupo</a>
-      </li>
-      <li>
-        <p><strong>2. Ative o teste</strong> tocando em <em>Torne-se um testador</em>. Se o botão não aparecer, aguarde alguns minutos e abra de novo.</p>
-        <a class="testers-btn" href="https://play.google.com/apps/testing/com.mercadojunto.app" target="_blank" rel="noopener">Ativar o teste</a>
-      </li>
-      <li>
-        <p><strong>3. Instale o app</strong> pela Google Play. Depois de ativar o teste, aguarde alguns minutos (em geral, uns 15) para o app ficar disponível. Antes disso, a Google Play pode mostrar <em>O item não foi encontrado</em>: é só esperar um pouco e abrir de novo.</p>
-        <a class="testers-btn" href="https://play.google.com/store/apps/details?id=com.mercadojunto.app" target="_blank" rel="noopener">Abrir na Google Play</a>
-      </li>
-    </ol>
-    <p class="testers-help">Teve alguma dificuldade? Escreva para <a href="#" data-mailto-u="suporte" data-mailto-d="mercadojunto.com.br" data-mailto-nocopy="">suporte&#64;mercadojunto.com.br</a>.</p>
-  </div>
-</dialog>
 
 <div class="wrap">
   <footer>
@@ -1762,15 +1702,6 @@
       });
     });
 
-    var dlg = document.getElementById('testers-dialog');
-    document.querySelectorAll('[data-open-testers]').forEach(function (el) {
-      el.addEventListener('click', function (e) {
-        e.preventDefault();
-        if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
-      });
-    });
-    dlg.querySelector('[data-close-testers]').addEventListener('click', function () { dlg.close(); });
-    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   })();
 </script>
 
