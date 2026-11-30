@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="https://mercadojunto.com.br/" />
+<title>Baixar o MercadoJunto</title>
+<!--
+  QR code inteligente (plano 2.7.3, §5.2): abre a loja do celular que leu o
+  código — iPhone → App Store, Android → Google Play, outros → página
+  inicial. Registra a visita no GoatCounter como "/baixar" antes de sair.
+-->
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #fbf7ef; color: #1a2a23; }
+  .box { max-width: 420px; margin: 0 auto; padding: 48px 20px; text-align: center; }
+  a { display: block; margin: 12px 0; padding: 14px; border-radius: 12px; background: #1a2a23; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="box">
+  <p>Abrindo a loja…</p>
+  <a href="https://apps.apple.com/br/app/id6822913739">Baixar na App Store</a>
+  <a href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dqr">Baixar no Google Play</a>
+</div>
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    var target = '/';
+    if (/android/i.test(ua)) {
+      target = 'https://play.google.com/store/apps/details?id=com.mercadojunto.app&referrer=utm_source%3Dqr';
+    } else if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+      target = 'https://apps.apple.com/br/app/id6822913739';
+    }
+    var gone = false;
+    function go() { if (!gone) { gone = true; location.replace(target); } }
+    // Conta a visita e sai; sem resposta do contador em 1,5 s, sai assim mesmo.
+    window.goatcounter = { no_onload: true };
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = '//gc.zgo.at/count.js';
+    s.setAttribute('data-goatcounter', 'https://mercadojunto.goatcounter.com/count');
+    s.onload = function () {
+      try { window.goatcounter.count({ path: '/baixar' }); } catch (e) {}
+      setTimeout(go, 300);
+    };
+    s.onerror = go;
+    document.head.appendChild(s);
+    setTimeout(go, 1500);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3DTZTKY97P.com.mercadojunto.app"],
+        "components": [
+          { "/": "/c", "comment": "Convite por link (app 2.7.3)" },
+          { "/": "/c/*", "comment": "Convite por link, com barra no fim" }
+        ]
+      }
+    ]
+  }
+}

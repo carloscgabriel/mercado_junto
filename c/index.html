@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#2f6b3d" />
+<title>Convite para uma lista de compras — MercadoJunto</title>
+<meta name="description" content="Você foi convidado para uma lista de compras compartilhada no MercadoJunto." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<!--
+  Página do convite por link (app 2.7.3 — spec §7.7). O app envia
+  https://mercadojunto.com.br/c#e=<e-mail do administrador>. Com o app
+  instalado, o link abre o app direto (App Links / Universal Links); esta
+  página só aparece sem o app, no computador ou com o link colado no
+  navegador. O e-mail vai depois do "#": não chega ao servidor nem ao
+  contador; é lido aqui e mostrado só como texto.
+-->
+<script>
+  (function () {
+    var ua = navigator.userAgent || '', c = 'os-desktop';
+    if (/android/i.test(ua)) c = 'os-android';
+    else if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) c = 'os-ios';
+    document.documentElement.classList.add(c);
+  })();
+</script>
+<style>
+  :root {
+    --forest: #2f6b3d;
+    --deep:   #1f4a2a;
+    --cream:  #f4ecdc;
+    --paper:  #fbf7ef;
+    --bone:   #ece4d2;
+    --sun:    #f0b94a;
+    --ink:    #1a2a23;
+    --muted:  #5a6b60;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px 48px; }
+  nav { padding: 24px 0; display: flex; align-items: center; gap: 12px; }
+  nav a { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand-icon { width: 36px; height: 36px; border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+  .brand-name { font-weight: 700; font-size: 16px; letter-spacing: -0.3px; }
+  h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(28px, 7vw, 40px);
+    line-height: 1.1;
+    letter-spacing: -0.8px;
+    margin: 16px 0 12px;
+  }
+  .lede { font-size: 17px; color: var(--muted); margin: 0 0 28px; }
+  .lede strong { color: var(--ink); word-break: break-all; }
+  .card {
+    background: #fff;
+    border: 1px solid #e5dfd1;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .step { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--forest); font-weight: 700; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 0;
+    font: 600 16px/1.2 inherit;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn-store { background: var(--ink); color: #fff; }
+  .btn-open { background: var(--forest); color: var(--cream); }
+  .btn-open:hover { background: var(--deep); }
+  .btn-copy { background: var(--cream); color: var(--deep); width: auto; padding: 10px 14px; font-size: 14px; }
+  .stores { display: grid; gap: 10px; }
+  .email-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .email {
+    flex: 1 1 200px;
+    font: 600 15px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--paper);
+    border: 1px solid #e5dfd1;
+    border-radius: 10px;
+    padding: 10px 12px;
+    word-break: break-all;
+  }
+  .hint { font-size: 14px; color: var(--muted); }
+  .qr { width: 160px; height: 160px; display: block; margin: 4px auto 10px; }
+  .desktop-only, .ios-only, .android-only, .mobile-only { display: none; }
+  .os-desktop .desktop-only { display: block; }
+  .os-ios .ios-only, .os-android .android-only { display: flex; }
+  .os-ios .mobile-only, .os-android .mobile-only { display: block; }
+  .os-desktop .stores .ios-only, .os-desktop .stores .android-only { display: flex; }
+  .with-email, .no-email { display: none; }
+  .has-email .with-email { display: block; }
+  .no-email-mode .no-email { display: block; }
+  .os-desktop .mobile-only, .no-email-mode .with-email, .has-email .no-email { display: none !important; }
+  footer { font-size: 13px; color: var(--muted); padding-top: 24px; }
+  footer a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="/">
+      <div class="brand-icon">
+        <svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true">
+          <rect width="100" height="100" fill="#2f6b3d"/>
+          <text x="50" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="900" fill="#f4ecdc" letter-spacing="-2">mj</text>
+          <rect x="22" y="74" width="56" height="2.6" rx="1.3" fill="#f0b94a"/>
+          <circle cx="32" cy="82" r="3.5" fill="#f0b94a"/>
+          <circle cx="68" cy="82" r="3.5" fill="#f0b94a"/>
+          <circle cx="55.5" cy="32" r="3" fill="#f0b94a"/>
+        </svg>
+      </div>
+      <span class="brand-name">MercadoJunto</span>
+    </a>
+  </nav>
+
+  <h1>Convite para uma lista de compras</h1>
+  <p class="lede with-email"><strong id="inviter"></strong> convidou você para uma lista de compras no MercadoJunto.</p>
+  <p class="lede no-email">O MercadoJunto é uma lista de compras compartilhada: todo mundo da casa usa a mesma lista, cada um no seu celular. Grátis e sem anúncios.</p>
+
+  <div class="card">
+    <p class="step">1. Instale o app</p>
+    <div class="stores">
+      <a class="btn btn-store ios-only" href="https://apps.apple.com/br/app/id6822913739" rel="noopener">Baixar na App Store</a>
+      <a class="btn btn-store android-only" href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dconvite" rel="noopener">Baixar no Google Play</a>
+    </div>
+    <div class="desktop-only" style="margin-top:16px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" role="img" aria-label="QR code para baixar o app no celular" class="qr" shape-rendering="crispEdges"><path fill="#fbf7ef" d="M0 0h33v33H0z"/><path fill="#1a2a23" d="M2 2h7v1h-7zM12 2h2v1h-2zM15 2h1v1h-1zM18 2h4v1h-4zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM13 3h5v1h-5zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM11 4h3v1h-3zM15 4h1v1h-1zM18 4h2v1h-2zM21 4h1v1h-1zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h5v1h-5zM20 5h2v1h-2zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM11 6h1v1h-1zM15 6h2v1h-2zM18 6h3v1h-3zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h2v1h-2zM13 7h1v1h-1zM15 7h2v1h-2zM20 7h3v1h-3zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM19 9h4v1h-4zM2 10h1v1h-1zM5 10h1v1h-1zM7 10h2v1h-2zM10 10h2v1h-2zM14 10h1v1h-1zM17 10h2v1h-2zM20 10h2v1h-2zM23 10h1v1h-1zM25 10h1v1h-1zM2 11h1v1h-1zM4 11h2v1h-2zM7 11h1v1h-1zM9 11h6v1h-6zM16 11h2v1h-2zM23 11h2v1h-2zM27 11h1v1h-1zM30 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM13 12h2v1h-2zM19 12h1v1h-1zM21 12h1v1h-1zM25 12h1v1h-1zM27 12h3v1h-3zM2 13h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM9 13h4v1h-4zM14 13h1v1h-1zM16 13h1v1h-1zM28 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM12 14h2v1h-2zM19 14h1v1h-1zM21 14h4v1h-4zM27 14h1v1h-1zM29 14h2v1h-2zM2 15h5v1h-5zM9 15h1v1h-1zM19 15h1v1h-1zM21 15h3v1h-3zM3 16h2v1h-2zM8 16h2v1h-2zM20 16h1v1h-1zM23 16h3v1h-3zM27 16h4v1h-4zM2 17h3v1h-3zM10 17h1v1h-1zM12 17h2v1h-2zM15 17h3v1h-3zM19 17h1v1h-1zM21 17h3v1h-3zM25 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM2 18h3v1h-3zM7 18h3v1h-3zM12 18h5v1h-5zM19 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM29 18h1v1h-1zM4 19h4v1h-4zM11 19h1v1h-1zM13 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM23 19h3v1h-3zM27 19h1v1h-1zM30 19h1v1h-1zM2 20h1v1h-1zM5 20h1v1h-1zM8 20h2v1h-2zM12 20h4v1h-4zM18 20h3v1h-3zM22 20h2v1h-2zM25 20h2v1h-2zM29 20h2v1h-2zM4 21h1v1h-1zM6 21h2v1h-2zM11 21h1v1h-1zM15 21h1v1h-1zM17 21h3v1h-3zM21 21h2v1h-2zM29 21h2v1h-2zM2 22h1v1h-1zM4 22h1v1h-1zM7 22h4v1h-4zM12 22h1v1h-1zM16 22h2v1h-2zM20 22h7v1h-7zM28 22h1v1h-1zM10 23h1v1h-1zM12 23h2v1h-2zM15 23h1v1h-1zM18 23h1v1h-1zM21 23h2v1h-2zM26 23h1v1h-1zM28 23h3v1h-3zM2 24h7v1h-7zM11 24h6v1h-6zM18 24h2v1h-2zM22 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM29 24h1v1h-1zM2 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM12 25h2v1h-2zM15 25h1v1h-1zM17 25h1v1h-1zM20 25h1v1h-1zM22 25h1v1h-1zM26 25h5v1h-5zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM11 26h4v1h-4zM16 26h4v1h-4zM22 26h5v1h-5zM30 26h1v1h-1zM2 27h1v1h-1zM4 27h3v1h-3zM8 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h3v1h-3zM19 27h1v1h-1zM21 27h1v1h-1zM24 27h6v1h-6zM2 28h1v1h-1zM4 28h3v1h-3zM8 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM20 28h2v1h-2zM26 28h3v1h-3zM30 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM11 29h1v1h-1zM13 29h2v1h-2zM16 29h2v1h-2zM19 29h1v1h-1zM22 29h3v1h-3zM29 29h1v1h-1zM2 30h7v1h-7zM10 30h4v1h-4zM15 30h2v1h-2zM19 30h1v1h-1zM22 30h1v1h-1zM24 30h2v1h-2zM27 30h1v1h-1zM29 30h1v1h-1z"/></svg>
+      <p class="hint" style="text-align:center">Abra esta mensagem no celular para entrar na lista. Ou aponte a câmera do celular para o código para baixar o app.</p>
+    </div>
+  </div>
+
+  <div class="card mobile-only with-email">
+    <p class="step">2. Entre na lista</p>
+    <p>Depois de instalar, volte à conversa e <strong>toque no link do convite de novo</strong> — ou toque no botão abaixo.</p>
+    <a class="btn btn-open" id="open-app" href="#">Já instalei — abrir o convite no app</a>
+  </div>
+
+  <div class="card">
+    <p class="step"><span class="with-email">Ou pelo e-mail</span><span class="no-email">2. Entre na lista</span></p>
+    <div class="with-email">
+      <p>No app, escolha <strong>"Juntar-se a uma lista existente"</strong> e informe o e-mail:</p>
+      <div class="email-row">
+        <span class="email" id="email-text"></span>
+        <button class="btn btn-copy" id="copy" type="button">Copiar</button>
+      </div>
+    </div>
+    <p class="no-email">No app, escolha <strong>"Juntar-se a uma lista existente"</strong> e informe o e-mail de quem administra a lista.</p>
+  </div>
+
+  <footer>
+    <a href="/">Site do MercadoJunto</a>
+    <a href="/termos-e-privacidade.html">Termos e Privacidade</a>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var email = null;
+    try {
+      var hash = location.hash.replace(/^#/, '');
+      var m = hash.split('&').map(function (p) { return p.split('='); })
+        .filter(function (p) { return p[0] === 'e'; })[0];
+      if (m && m[1]) {
+        var v = decodeURIComponent(m[1].replace(/\+/g, '%2B')).trim().toLowerCase();
+        if (v.length <= 254 && /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(v)) email = v;
+      }
+    } catch (e) { email = null; }
+
+    if (!email) { root.classList.add('no-email-mode'); return; }
+    root.classList.add('has-email');
+    document.getElementById('inviter').textContent = email;
+    document.getElementById('email-text').textContent = email;
+    document.getElementById('open-app').href =
+      'mercadojunto://convite?e=' + encodeURIComponent(email);
+
+    var copy = document.getElementById('copy');
+    copy.addEventListener('click', function () {
+      function done() { copy.textContent = 'Copiado'; setTimeout(function () { copy.textContent = 'Copiar'; }, 1600); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done).catch(function () {});
+      } else {
+        var r = document.createRange();
+        r.selectNodeContents(document.getElementById('email-text'));
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        try { document.execCommand('copy'); done(); } catch (e) {}
+      }
+    });
+  })();
+</script>
+
+<!-- Contador de visitas anônimo, sem cookies (GoatCounter). Conta só "/c/":
+     o e-mail fica depois do "#" e não é enviado. -->
+<script data-goatcounter="https://mercadojunto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

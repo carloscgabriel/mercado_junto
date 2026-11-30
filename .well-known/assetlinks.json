@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mercadojunto.app",
+      "sha256_cert_fingerprints": [
+        "56:C2:0E:22:07:E1:51:23:5F:39:23:8C:C3:2A:D6:00:03:80:1D:86:71:AF:93:95:99:FD:F6:C8:58:14:25:6A",
+        "62:69:97:3D:A6:78:77:BA:D4:6C:DD:BC:12:C4:9A:6E:D9:3B:0A:9B:E7:62:02:CA:D0:D9:C6:D1:81:D7:83:C3"
+      ]
+    }
+  }
+]
