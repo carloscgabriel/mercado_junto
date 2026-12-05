@@ -73,14 +73,19 @@
     });
   });
 
-  // ---- Origem da visita nos links da Google Play ----
+  // ---- Origem da visita nos links das lojas ----
   // Quem chega por um link curto (/ig, /wa, /qr...) traz ?utm_source=<canal>;
-  // o canal segue para a Play (aparece em "Aquisição" na Play Console).
+  // o canal segue para a Play (aparece em "Aquisição" na Play Console) e para
+  // a App Store (ct= do link de campanha; aparece em Análise > Campanhas no
+  // App Store Connect).
   var m = /[?&]utm_source=([a-z0-9_-]{1,20})(?:&|$)/i.exec(location.search);
   if (m) {
     var canal = m[1].toLowerCase();
     document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
       a.href = a.href.replace(/referrer=utm_source%3D[a-z0-9_-]+/i, 'referrer=utm_source%3D' + canal);
+    });
+    document.querySelectorAll('a[href*="apps.apple.com"][href*="ct="]').forEach(function (a) {
+      a.href = a.href.replace(/([?&]ct=)[a-z0-9_-]+/i, '$1' + canal);
     });
   }
 
