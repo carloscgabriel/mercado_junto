@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Transparência — MercadoJunto</title>
+<meta name="description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<link rel="canonical" href="https://mercadojunto.com.br/transparencia/" />
+<meta name="theme-color" content="#2f6b3d" />
+<link rel="icon" href="../favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icone-192.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MercadoJunto" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:url" content="https://mercadojunto.com.br/transparencia/" />
+<meta property="og:title" content="Transparência — MercadoJunto" />
+<meta property="og:description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<meta property="og:image" content="https://mercadojunto.com.br/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="MercadoJunto: uma lista de compras para até 10 pessoas, com a tela do app no celular." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Transparência — MercadoJunto" />
+<meta name="twitter:description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<meta name="twitter:image" content="https://mercadojunto.com.br/og-image.jpg" />
+
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/comum.css?v=20261205" />
+<link rel="stylesheet" href="../assets/site.css?v=20261205" />
+<script>
+  // Marca o aparelho no <html> (os-ios, os-android ou os-desktop) para mostrar a loja certa.
+  (function () {
+    var ua = navigator.userAgent || '', c = 'os-desktop';
+    if (/android/i.test(ua)) c = 'os-android';
+    else if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) c = 'os-ios';
+    document.documentElement.classList.add(c);
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="MercadoJunto — página inicial">
+      <img src="../assets/img/icone-96.png" alt="" width="36" height="36" />
+      <span>MercadoJunto</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="site-nav" id="menu" aria-label="Principal">
+      <a href="../#como-funciona">Como funciona</a>
+      <a href="../#perguntas">Perguntas</a>
+      <a href="../transparencia/" aria-current="page">Transparência</a>
+      <a href="../imprensa/">Imprensa</a>
+      <a class="nav-cta" href="../#baixar">Baixar grátis</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="wrap page-head">
+    <p class="eyebrow">Transparência</p>
+    <h1>Os números do app, abertos.</h1>
+    <p>Quantas pessoas usam o MercadoJunto, quantas listas têm mais de uma pessoa e como anda o servidor. Atualizado uma vez por dia, à noite.</p>
+  </section>
+
+  <section class="wrap" aria-label="Painel de números">
+    <div class="panel-tabs" role="group" aria-label="Página do painel">
+      <button type="button" class="panel-tab" aria-pressed="true" data-panel-page="tEnnC" data-h="960">Resumo</button>
+      <button type="button" class="panel-tab" aria-pressed="false" data-panel-page="p_d13inxnw9d" data-h="900">Detalhes por dia</button>
+    </div>
+    <div class="panel-box">
+      <iframe id="painel" src="https://datastudio.google.com/embed/reporting/94e46cd6-a987-4c19-945c-d21f933ea163/page/tEnnC" title="Painel de transparência do MercadoJunto (Data Studio)" loading="lazy" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </div>
+    <p class="panel-note">O período pode ser mudado no topo do painel. No celular, role dentro do painel para ver tudo. Se ele não carregar, <a href="https://datastudio.google.com/reporting/94e46cd6-a987-4c19-945c-d21f933ea163" rel="noopener">abra o painel em outra aba</a>.</p>
+  </section>
+
+  <section class="wrap explain">
+    <div>
+      <h2>O que entra</h2>
+      <p>Só totais: contas, pessoas ativas, listas, listas com 2 ou mais pessoas, produtos adicionados e removidos, buscas, uso por iPhone e Android e o trabalho do servidor.</p>
+    </div>
+    <div>
+      <h2>O que fica de fora</h2>
+      <p>Qualquer dado pessoal: e-mails, listas e itens de cada pessoa. Também ficam de fora os termos buscados e as contas da família e de revisão das lojas.</p>
+    </div>
+    <div>
+      <h2>O número que mais importa</h2>
+      <p>Listas com 2 ou mais pessoas: listas usadas por mais de uma pessoa, que é para o que o app existe.</p>
+    </div>
+  </section>
+
+  <div class="wrap"><p class="legal-note">Como os dados do app são tratados: <a href="../termos-e-privacidade.html">Termos e Privacidade (LGPD)</a>.</p></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="../assets/img/icone-96.png" alt="" width="26" height="26" loading="lazy" />
+      <span>© 2026 MercadoJunto · Este site conta visitas de forma anônima, sem cookies.</span>
+    </div>
+    <nav class="footer-links" aria-label="Rodapé">
+      <a href="#" data-mailto-u="suporte" data-mailto-d="mercadojunto.com.br">suporte&#64;mercadojunto.com.br</a>
+      <a href="../termos-e-privacidade.html">Termos e Privacidade (LGPD)</a>
+      <a href="../excluir-conta-e-dados.html">Excluir conta e dados</a>
+      <a href="../imprensa/">Imprensa</a>
+      <a href="../transparencia/">Transparência</a>
+    </nav>
+  </div>
+</footer>
+<script src="../assets/site.js?v=20261205" defer></script>
+<!-- Contador de visitas anônimo, sem cookies (GoatCounter) -->
+<script data-goatcounter="https://mercadojunto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

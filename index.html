@@ -3,40 +3,35 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mercado Junto — Uma lista de compras para até 10 pessoas</title>
-<meta name="description" content="App grátis de lista de compras compartilhada em tempo real. Use sozinho ou com até 9 outras pessoas: família, casal, colegas de casa, equipe. Cada participante com suas próprias permissões." />
+<title>MercadoJunto — Uma lista de compras para até 10 pessoas</title>
+<meta name="description" content="App grátis de lista de compras compartilhada em tempo real, para até 10 pessoas, no iPhone e no Android. Sem anúncios, sem assinatura e sem venda de dados." />
+<link rel="canonical" href="https://mercadojunto.com.br/" />
 <meta name="theme-color" content="#2f6b3d" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<link rel="apple-touch-icon" href="favicon.svg" />
+<link rel="icon" href="favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icone-192.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-<!-- Open Graph -->
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Mercado Junto — Uma lista. Até 10 pessoas. Zero esquecimentos." />
-<meta property="og:description" content="App grátis de lista de compras compartilhada em tempo real, para até 10 pessoas. Família, casal, república ou equipe — todo mundo na mesma lista." />
-<meta property="og:image" content="og-image.png?v=4" />
-<meta property="og:image:width" content="2400" />
-<meta property="og:image:height" content="1260" />
+<meta property="og:site_name" content="MercadoJunto" />
 <meta property="og:locale" content="pt_BR" />
-
-<!-- Twitter -->
+<meta property="og:url" content="https://mercadojunto.com.br/" />
+<meta property="og:title" content="MercadoJunto — Uma lista. Até 10 pessoas. Zero esquecimentos." />
+<meta property="og:description" content="Lista de compras compartilhada em tempo real, para até 10 pessoas. Grátis, sem anúncios, para iPhone e Android." />
+<meta property="og:image" content="https://mercadojunto.com.br/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="MercadoJunto: uma lista de compras para até 10 pessoas, com a tela do app no celular." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Mercado Junto — Uma lista. Até 10 pessoas. Zero esquecimentos." />
-<meta name="twitter:description" content="App grátis de lista de compras compartilhada em tempo real, para até 10 pessoas." />
-<meta name="twitter:image" content="og-image.png?v=4" />
+<meta name="twitter:title" content="MercadoJunto — Uma lista. Até 10 pessoas. Zero esquecimentos." />
+<meta name="twitter:description" content="Lista de compras compartilhada em tempo real, para até 10 pessoas. Grátis, sem anúncios, para iPhone e Android." />
+<meta name="twitter:image" content="https://mercadojunto.com.br/og-image.jpg" />
 
-<!-- Bundler thumbnail -->
-<template id="__bundler_thumbnail">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-    <rect width="100" height="100" fill="#2f6b3d"/>
-    <text x="50" y="62" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="900" fill="#f4ecdc" letter-spacing="-2">mj</text>
-    <rect x="22" y="74" width="56" height="3" rx="1.5" fill="#f0b94a"/>
-    <circle cx="32" cy="82" r="3.5" fill="#f0b94a"/>
-    <circle cx="68" cy="82" r="3.5" fill="#f0b94a"/>
-  </svg>
-</template>
-<meta name="apple-itunes-app" content="app-id=6822913739" />
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/comum.css?v=20261205" />
+<link rel="stylesheet" href="assets/site.css?v=20261205" />
 <script>
-  // Marca o tipo de aparelho no <html> (os-ios, os-android ou os-desktop) para mostrar a loja certa.
+  // Marca o aparelho no <html> (os-ios, os-android ou os-desktop) para mostrar a loja certa.
   (function () {
     var ua = navigator.userAgent || '', c = 'os-desktop';
     if (/android/i.test(ua)) c = 'os-android';
@@ -44,1667 +39,248 @@
     document.documentElement.classList.add(c);
   })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&display=swap" rel="stylesheet" />
-<style>
-  :root {
-    --forest: #2f6b3d;
-    --deep:   #1f4a2a;
-    --pine:   #13351f;
-    --cream:  #f4ecdc;
-    --paper:  #fbf7ef;
-    --bone:   #ece4d2;
-    --sun:    #f0b94a;
-    --ink:    #1a2a23;
-    --muted:  #5a6b60;
-  }
-  * { box-sizing: border-box; }
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'Inter', system-ui, sans-serif;
-    -webkit-font-smoothing: antialiased;
-    line-height: 1.5;
-    overflow-x: clip;
-  }
-  a { color: inherit; text-decoration: none; }
-  .wrap {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 0 32px;
-  }
-
-  /* ---- NAV ---- */
-  nav {
-    padding: 28px 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .brand-icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 9px;
-    overflow: hidden;
-    flex-shrink: 0;
-  }
-  .brand-name {
-    font-weight: 700;
-    font-size: 16px;
-    letter-spacing: -0.3px;
-  }
-  .nav-links {
-    display: flex;
-    gap: 32px;
-    font-size: 14px;
-    color: var(--muted);
-    font-weight: 500;
-  }
-  .nav-links a:hover { color: var(--ink); }
-  .badge-free {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: var(--cream);
-    color: var(--deep);
-    font-size: 12px;
-    font-weight: 600;
-    padding: 6px 12px;
-    border-radius: 999px;
-    border: 1px solid #e5dfd1;
-  }
-  .badge-free::before {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--forest);
-  }
-
-  /* ---- HERO ---- */
-  .hero {
-    padding: 60px 0 100px;
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    gap: 64px;
-    align-items: center;
-  }
-  .eyebrow {
-    font-size: 12px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--forest);
-    font-weight: 700;
-    margin-bottom: 24px;
-  }
-  h1 {
-    font-family: 'Fraunces', Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(44px, 6vw, 76px);
-    line-height: 1;
-    letter-spacing: -2px;
-    margin: 0 0 28px;
-    color: var(--ink);
-  }
-  h1 em {
-    font-style: italic;
-    font-weight: 400;
-    color: var(--forest);
-  }
-  .lede {
-    font-size: 19px;
-    line-height: 1.55;
-    color: var(--muted);
-    max-width: 480px;
-    margin: 0 0 40px;
-  }
-  .cta-row {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--forest);
-    color: var(--cream);
-    padding: 16px 24px;
-    border-radius: 12px;
-    font-weight: 600;
-    font-size: 15px;
-    transition: background 120ms;
-  }
-  .btn-primary:hover { background: var(--deep); }
-  .btn-primary svg { flex-shrink: 0; }
-  .btn-ghost {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: var(--ink);
-    padding: 16px 8px;
-    font-weight: 600;
-    font-size: 15px;
-  }
-  .btn-ghost svg { flex-shrink: 0; }
-  .btn-ghost:hover { color: var(--forest); }
-
-  /* Hero icon side */
-  .hero-art {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .hero-icon {
-    width: 360px;
-    height: 360px;
-    border-radius: 81px;
-    overflow: hidden;
-    box-shadow:
-      0 1px 0 rgba(255,255,255,0.25) inset,
-      0 30px 60px -20px rgba(20,40,30,0.5),
-      0 6px 16px rgba(0,0,0,0.15);
-    transform: rotate(-6deg);
-  }
-  .hero-blob {
-    position: absolute;
-    z-index: -1;
-    width: 480px;
-    height: 480px;
-    background: radial-gradient(circle, rgba(240,185,74,0.25), rgba(240,185,74,0) 65%);
-    border-radius: 50%;
-  }
-  /* small floating chips */
-  .chip {
-    position: absolute;
-    background: white;
-    border-radius: 12px;
-    padding: 12px 14px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    box-shadow: 0 10px 30px -10px rgba(20,40,30,0.25), 0 2px 4px rgba(0,0,0,0.05);
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--ink);
-  }
-  .chip-dot {
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: var(--forest);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .chip-dot svg { width: 9px; height: 9px; }
-  .chip-1 { top: 30px; left: -10px; transform: rotate(-4deg); }
-  .chip-2 { bottom: 60px; right: -10px; transform: rotate(3deg); }
-  .chip-3 { bottom: -10px; left: 40px; transform: rotate(-2deg); }
-  .chip .qty {
-    background: var(--cream);
-    color: var(--deep);
-    font-size: 11px;
-    font-weight: 700;
-    padding: 2px 6px;
-    border-radius: 6px;
-    margin-left: 6px;
-  }
-  .chip .by {
-    font-size: 10px;
-    color: var(--muted);
-    font-weight: 500;
-    margin-left: 6px;
-    padding-left: 8px;
-    border-left: 1px solid #e5dfd1;
-  }
-
-  /* ---- SECTION COMMON ---- */
-  section { padding: 100px 0; }
-  .section-eyebrow {
-    font-size: 12px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--forest);
-    font-weight: 700;
-    margin-bottom: 16px;
-  }
-  h2 {
-    font-family: 'Fraunces', Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(34px, 4vw, 52px);
-    line-height: 1.05;
-    letter-spacing: -1.5px;
-    margin: 0 0 20px;
-    max-width: 720px;
-  }
-  .section-lede {
-    font-size: 17px;
-    color: var(--muted);
-    line-height: 1.55;
-    max-width: 560px;
-    margin: 0;
-  }
-
-  /* ---- HOW IT WORKS ---- */
-  .how {
-    background: var(--deep);
-    color: var(--cream);
-    border-radius: 32px;
-    padding: 80px 64px;
-    margin: 0 32px;
-  }
-  .how .section-eyebrow { color: var(--sun); }
-  .how h2 { color: var(--cream); }
-  .how .section-lede { color: rgba(244,236,220,0.7); }
-  .steps {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 48px;
-    margin-top: 64px;
-  }
-  .step-num {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 56px;
-    font-weight: 400;
-    color: var(--sun);
-    line-height: 1;
-    margin-bottom: 24px;
-    font-style: italic;
-  }
-  .step h3 {
-    font-size: 22px;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    margin: 0 0 12px;
-    color: var(--cream);
-  }
-  .step p {
-    margin: 0;
-    color: rgba(244,236,220,0.75);
-    line-height: 1.55;
-    font-size: 15px;
-  }
-  .step-divider {
-    width: 40px;
-    height: 1px;
-    background: rgba(244,236,220,0.25);
-    margin-bottom: 24px;
-  }
-
-  /* ---- SCREENS ---- */
-  .screens-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 40px;
-    margin-bottom: 72px;
-  }
-  .screens-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
-    align-items: start;
-  }
-  .screen-card {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-  .screen-card.center { transform: translateY(-32px); }
-  .screen-frame {
-    position: relative;
-    aspect-ratio: 9 / 18.5;
-    background: #0a0a0a;
-    border-radius: 36px;
-    padding: 8px;
-    box-shadow:
-      0 30px 60px -20px rgba(20,40,30,0.3),
-      0 6px 16px rgba(0,0,0,0.1),
-      0 0 0 1px #1a1a1a inset;
-  }
-  .screen-inner {
-    width: 100%;
-    height: 100%;
-    border-radius: 28px;
-    overflow: hidden;
-    background: white;
-    position: relative;
-  }
-  /* notch */
-  .screen-frame::before {
-    content: "";
-    position: absolute;
-    top: 12px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80px;
-    height: 22px;
-    background: #0a0a0a;
-    border-radius: 12px;
-    z-index: 10;
-  }
-  .screen-label {
-    text-align: center;
-  }
-  .screen-label .num {
-    font-family: 'Fraunces', Georgia, serif;
-    font-style: italic;
-    font-size: 13px;
-    color: var(--forest);
-    font-weight: 600;
-  }
-  .screen-label h4 {
-    margin: 4px 0 6px;
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: -0.3px;
-  }
-  .screen-label p {
-    margin: 0;
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.5;
-  }
-
-  /* Phone UI styles (shared) */
-  .app-bar {
-    padding: 38px 16px 12px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .app-title {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: -0.2px;
-    color: var(--ink);
-  }
-  .app-icon-btn {
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: var(--cream);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--forest);
-  }
-  .badge-active {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--forest);
-    border: 1.5px solid white;
-  }
-  .partner-badge {
-    margin: 0 16px 12px;
-    background: var(--cream);
-    padding: 10px 12px;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    color: var(--deep);
-    font-weight: 500;
-  }
-  .partner-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--forest);
-  }
-  .item-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 16px;
-    border-bottom: 1px solid #f0eadc;
-  }
-  .item-thumb {
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    background: var(--bone);
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 16px;
-  }
-  .item-text { flex: 1; min-width: 0; }
-  .item-name {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--ink);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .item-brand {
-    font-size: 10px;
-    color: var(--muted);
-    margin-top: 1px;
-  }
-  .item-qty {
-    background: var(--cream);
-    color: var(--deep);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 3px 7px;
-    border-radius: 6px;
-  }
-  .item-remove {
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    background: transparent;
-    color: #d83a2e;
-    border: 1.8px solid #d83a2e;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-    flex-shrink: 0;
-    cursor: pointer;
-  }
-  .app-bar-green {
-    background: var(--forest);
-    color: white;
-    padding: 32px 14px 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .app-bar-green .title-row {
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    font-size: 14px;
-    font-weight: 700;
-  }
-  .app-bar-green .back {
-    width: 20px;
-    color: white;
-    flex-shrink: 0;
-  }
-  .app-bar-green .right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: white;
-  }
-  .app-bar-green .icon-with-dot { position: relative; }
-  .app-bar-green .icon-with-dot .dot {
-    position: absolute;
-    top: -2px;
-    right: -2px;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #b6e3a0;
-    border: 1.2px solid var(--forest);
-  }
-  .list-card {
-    margin: 10px 12px;
-    background: white;
-    border-radius: 14px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-    padding: 8px 10px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .list-card .item-thumb {
-    width: 42px;
-    height: 42px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    flex-shrink: 0;
-    background: var(--bone);
-  }
-  .list-card .item-text { flex: 1; min-width: 0; }
-  .list-card .item-name { font-size: 12px; font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .list-card .item-brand { font-size: 10px; color: #999; margin-top: 1px; }
-  .list-card .item-qty {
-    background: #e3f0d8;
-    color: var(--forest);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 4px 9px;
-    border-radius: 999px;
-  }
-  .fab-pill {
-    position: absolute;
-    bottom: 16px;
-    right: 14px;
-    background: var(--forest);
-    color: white;
-    border-radius: 14px;
-    padding: 10px 16px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    box-shadow: 0 8px 20px -4px rgba(31,74,42,0.4);
-  }
-  .scr2-heading {
-    padding: 16px 16px 4px;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--forest);
-    line-height: 1.2;
-  }
-  .scr2-sub {
-    padding: 0 16px;
-    font-size: 11px;
-    color: #888;
-    line-height: 1.4;
-  }
-  .scr2-input {
-    margin: 14px 16px 10px;
-    border: 1.5px solid var(--forest);
-    border-radius: 10px;
-    padding: 10px 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #aaa;
-    font-size: 11px;
-  }
-  .scr2-btn-primary {
-    margin: 0 16px 8px;
-    background: var(--forest);
-    color: white;
-    border-radius: 10px;
-    padding: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 700;
-  }
-  .scr2-btn-outline {
-    margin: 0 16px 14px;
-    border: 1.5px solid var(--forest);
-    color: var(--forest);
-    border-radius: 10px;
-    padding: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    font-size: 12px;
-    font-weight: 700;
-  }
-  .scr2-section { padding: 0 16px 6px; font-size: 12px; font-weight: 700; color: var(--ink); }
-  .add-btn {
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: var(--forest);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .share-card-active {
-    margin: 16px;
-    background: #e8f1de;
-    border: 1.5px solid #b9d6a0;
-    border-radius: 12px;
-    padding: 14px;
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .share-card-active .check {
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    border: 2px solid var(--forest);
-    color: var(--forest);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .share-card-active .title { font-size: 12px; font-weight: 700; color: var(--ink); }
-  .share-card-active .label { font-size: 11px; color: var(--forest); margin-top: 4px; }
-  .share-card-active .email { font-size: 11px; color: var(--forest); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .share-howto-title { padding: 8px 16px 8px; font-size: 14px; font-weight: 700; color: var(--ink); }
-  .share-howto-row { padding: 6px 16px; display: flex; align-items: flex-start; gap: 10px; font-size: 11px; color: var(--ink); }
-  .share-howto-row .ico {
-    width: 22px; height: 22px; border-radius: 50%;
-    color: var(--forest);
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-  }
-  .share-cancel {
-    margin: 18px 16px 0;
-    padding: 11px 12px;
-    border: 1.5px solid #d83a2e;
-    border-radius: 10px;
-    color: #d83a2e;
-    font-size: 12px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
-  .fab {
-    position: absolute;
-    bottom: 24px;
-    right: 16px;
-    width: 44px;
-    height: 44px;
-    border-radius: 14px;
-    background: var(--forest);
-    color: var(--cream);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 8px 20px -4px rgba(31,74,42,0.4);
-  }
-
-  /* search screen */
-  .search-bar {
-    margin: 8px 16px 16px;
-    background: #f5efe0;
-    border-radius: 10px;
-    padding: 10px 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    color: var(--muted);
-  }
-  .search-section-title {
-    padding: 4px 16px 6px;
-    font-size: 9px;
-    color: var(--muted);
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-weight: 700;
-  }
-  .manual-tile {
-    margin: 0 16px 8px;
-    border: 1.5px dashed #d6cfc0;
-    border-radius: 10px;
-    padding: 10px 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--forest);
-  }
-
-  /* sharing screen */
-  .share-status {
-    margin: 8px 16px 18px;
-    background: var(--deep);
-    color: var(--cream);
-    border-radius: 14px;
-    padding: 16px 14px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 2px;
-  }
-  .share-status-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: var(--sun);
-    color: var(--deep);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 4px;
-  }
-  .share-status-text { font-size: 12px; font-weight: 700; }
-  .share-status-sub { font-size: 10px; color: rgba(244,236,220,0.7); }
-  .share-status-count {
-    margin-top: 8px;
-    background: rgba(240,185,74,0.15);
-    color: var(--sun);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 3px 10px;
-    border-radius: 999px;
-    letter-spacing: 0.4px;
-  }
-  .member-row {
-    margin: 0 12px 6px;
-    background: white;
-    border-radius: 12px;
-    padding: 8px 10px;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-  }
-  .member-avatar {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: var(--forest);
-    color: var(--cream);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 11px;
-    font-weight: 700;
-    flex-shrink: 0;
-  }
-  .member-avatar.admin { background: var(--sun); color: var(--deep); }
-  .member-info { flex: 1; min-width: 0; }
-  .member-name {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--ink);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .perm-row { display: flex; gap: 3px; margin-top: 3px; }
-  .perm-pill {
-    font-size: 8px;
-    font-weight: 700;
-    letter-spacing: 0.3px;
-    padding: 2px 5px;
-    border-radius: 4px;
-    background: #e3f0d8;
-    color: var(--forest);
-    text-transform: uppercase;
-  }
-  .perm-pill.off { background: #f0eadc; color: #b0a89a; }
-  .perm-pill.admin {
-    background: var(--sun);
-    color: var(--deep);
-  }
-  .invite-btn {
-    margin: 12px 12px 6px;
-    background: var(--forest);
-    color: white;
-    border-radius: 10px;
-    padding: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    font-size: 11px;
-    font-weight: 700;
-  }
-  .invite-share {
-    margin: 0 12px;
-    border: 1.5px solid var(--forest);
-    color: var(--forest);
-    border-radius: 10px;
-    padding: 9px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    font-size: 11px;
-    font-weight: 700;
-    background: transparent;
-  }
-  .share-section-label {
-    padding: 0 16px 6px;
-    font-size: 9px;
-    color: var(--muted);
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-weight: 700;
-  }
-  .share-field {
-    margin: 0 16px 18px;
-    padding: 10px 12px;
-    background: var(--bone);
-    border-radius: 10px;
-  }
-  .share-field-label {
-    font-size: 9px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-weight: 600;
-    margin-bottom: 3px;
-  }
-  .share-field-value {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--ink);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .share-disconnect {
-    margin: 6px 16px 0;
-    padding: 10px 12px;
-    border: 1px solid #e7c4be;
-    border-radius: 10px;
-    color: #b03a2e;
-    font-size: 11px;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-  }
-
-  /* ---- DOWNLOAD ---- */
-  .download {
-    text-align: center;
-    padding: 120px 0 100px;
-  }
-  .download h2 {
-    margin: 0 auto 20px;
-  }
-  .download .section-lede {
-    margin: 0 auto 48px;
-  }
-  .play-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    background: var(--ink);
-    color: white;
-    padding: 14px 22px;
-    border-radius: 12px;
-    font-weight: 500;
-    transition: transform 120ms;
-    position: relative;
-  }
-  .play-badge:hover { transform: translateY(-2px); }
-  .store-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
-  .store-badges .play-badge { width: 240px; box-sizing: border-box; }
-  .play-badge .play-icon {
-    width: 28px;
-    height: 28px;
-    flex-shrink: 0;
-  }
-  .play-badge .play-text {
-    text-align: left;
-    line-height: 1.1;
-  }
-  .play-badge .play-text .small {
-    font-size: 10px;
-    color: rgba(255,255,255,0.7);
-    letter-spacing: 0.5px;
-  }
-  .play-badge .play-text .big {
-    font-size: 18px;
-    font-weight: 600;
-    margin-top: 2px;
-  }
-
-  /* ---- FOOTER ---- */
-  footer {
-    border-top: 1px solid #e5dfd1;
-    padding: 40px 0 60px;
-    font-size: 13px;
-    color: var(--muted);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-  .footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px 24px;
-  }
-
-  /* responsive */
-  @media (max-width: 640px) {
-    footer {
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 24px;
-    }
-    .footer-links {
-      flex-direction: column;
-      gap: 14px;
-    }
-  }
-
-  /* responsive */
-  @media (max-width: 900px) {
-    .hero {
-      grid-template-columns: 1fr;
-      gap: 48px;
-      padding: 40px 0 60px;
-    }
-    .hero-icon { width: 280px; height: 280px; border-radius: 63px; }
-    .how { padding: 56px 32px; margin: 0; border-radius: 20px; }
-    .steps { grid-template-columns: 1fr; gap: 40px; }
-    .screens-grid { grid-template-columns: 1fr; gap: 56px; }
-    .screen-card.center { transform: none; }
-    .screen-frame { max-width: 280px; margin: 0 auto; }
-    .screens-header { flex-direction: column; align-items: flex-start; }
-    section { padding: 64px 0; }
-    .nav-links { display: none; }
-  }
-
-  /* ---- POR QUE É GRÁTIS ---- */
-  .story {
-    background: var(--cream);
-    border-radius: 32px;
-    padding: 72px 64px;
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 56px;
-    align-items: center;
-  }
-  .story h2 { margin-bottom: 0; }
-  .story p { font-size: 17px; line-height: 1.65; color: var(--ink); margin: 0 0 16px; text-wrap: pretty; }
-  .story p:last-child { margin-bottom: 0; }
-  .story .pledges { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .story .pledges li { background: var(--paper); border: 1px solid #e5dfd1; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; color: var(--deep); }
-
-  /* ---- PERGUNTAS ---- */
-  .faq-list { max-width: 760px; margin-top: 40px; }
-  .faq-list details { border-bottom: 1px solid #e5dfd1; padding: 20px 0; }
-  .faq-list details:first-child { border-top: 1px solid #e5dfd1; }
-  .faq-list summary { list-style: none; cursor: pointer; font-size: 18px; font-weight: 600; display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
-  .faq-list summary::-webkit-details-marker { display: none; }
-  .faq-list summary::after { content: "+"; font-size: 22px; font-weight: 500; color: var(--forest); flex-shrink: 0; }
-  .faq-list details[open] summary::after { content: "\2013"; }
-  .faq-list details p { margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 680px; text-wrap: pretty; }
-  .faq-list details a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
-
-  /* ---- LOJA CERTA PARA CADA APARELHO ---- */
-  html.os-ios .store-badges [data-store="ios"] { order: -1; }
-  .platform-note { display: none; max-width: 520px; margin: 28px auto 0; font-size: 15px; line-height: 1.55; color: var(--ink); background: var(--cream); border-radius: 14px; padding: 14px 18px; text-wrap: pretty; }
-  html.os-ios .platform-note.for-ios { display: block; }
-  .qr-block { display: none; align-items: center; justify-content: center; gap: 20px; margin: 40px auto 0; max-width: 520px; text-align: left; }
-  html.os-desktop .qr-block { display: flex; }
-  .qr-block .qr-svg { width: 132px; height: 132px; flex-shrink: 0; border-radius: 12px; background: var(--paper); border: 1px solid #e5dfd1; padding: 8px; }
-  .qr-block p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
-  .qr-block strong { color: var(--ink); }
-  .site-note { font-size: 12px; color: var(--muted); }
-
-  @media (max-width: 900px) {
-    .story { grid-template-columns: 1fr; gap: 24px; padding: 48px 28px; border-radius: 24px; }
-  }
-</style>
+<meta name="apple-itunes-app" content="app-id=6822913739" />
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "MercadoJunto",
+    "alternateName": "MercadoJunto: Lista de Compras",
+    "description": "Lista de compras compartilhada em tempo real para até 10 pessoas, no iPhone e no Android. Grátis, sem anúncios e sem assinatura.",
+    "url": "https://mercadojunto.com.br/",
+    "image": "https://mercadojunto.com.br/og-image.jpg",
+    "inLanguage": "pt-BR",
+    "operatingSystem": "Android, iOS",
+    "applicationCategory": "ShoppingApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    },
+    "downloadUrl": [
+      "https://apps.apple.com/br/app/mercadojunto/id6822913739",
+      "https://play.google.com/store/apps/details?id=com.mercadojunto.app"
+    ],
+    "sameAs": [
+      "https://apps.apple.com/br/app/mercadojunto/id6822913739",
+      "https://play.google.com/store/apps/details?id=com.mercadojunto.app"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "MercadoJunto",
+    "url": "https://mercadojunto.com.br/",
+    "inLanguage": "pt-BR"
+  }
+]
+</script>
 </head>
 <body>
-
-<div class="wrap">
-  <nav>
-    <div class="brand">
-      <div class="brand-icon">
-        <svg viewBox="0 0 100 100" width="40" height="40">
-          <rect width="100" height="100" fill="#2f6b3d"/>
-          <text x="50" y="62" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="900" fill="#f4ecdc" letter-spacing="-2">mj</text>
-          <rect x="22" y="74" width="56" height="2.6" rx="1.3" fill="#f0b94a"/>
-          <circle cx="32" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="68" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="55.5" cy="32" r="3" fill="#f0b94a"/>
-          <path d="M55.5 29 Q57 27 58.5 28" stroke="#f4ecdc" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <div class="brand-name">Mercado Junto</div>
-    </div>
-    <div class="nav-links">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="MercadoJunto — página inicial">
+      <img src="assets/img/icone-96.png" alt="" width="36" height="36" />
+      <span>MercadoJunto</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="site-nav" id="menu" aria-label="Principal">
       <a href="#como-funciona">Como funciona</a>
-      <a href="#telas">O app</a>
       <a href="#perguntas">Perguntas</a>
-      <a href="#download">Baixar</a>
-    </div>
-    <span class="badge-free">Grátis, sem anúncios</span>
-  </nav>
-</div>
+      <a href="transparencia/">Transparência</a>
+      <a href="imprensa/">Imprensa</a>
+      <a class="nav-cta" href="#baixar">Baixar grátis</a>
+    </nav>
+  </div>
+</header>
 
-<!-- HERO -->
-<div class="wrap">
-  <section class="hero" style="padding-top: 40px;">
-    <div>
-      <div class="eyebrow">App de lista de compras compartilhada</div>
-      <h1>Uma lista. <br/><em>Até 10 pessoas.</em><br/>Zero esquecimentos.</h1>
-      <p class="lede">
-        Mercado Junto sincroniza a lista de compras em tempo real entre você e até 9 outras pessoas. Use sozinho, com seu parceiro, sua família, sua república ou sua equipe — quem chegar primeiro no mercado, leva tudo certo.
-      </p>
-      <div class="cta-row">
-        <a href="#download" class="btn-primary">
-          Baixar grátis
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-        <a href="#video" id="open-video-btn" class="btn-ghost">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-            <path d="M8 5v14l11-7L8 5z" fill="currentColor"/>
-          </svg>
-          Assistir vídeo (36 s)
-        </a>
+<main id="conteudo">
+
+  <!-- PRIMEIRA TELA -->
+  <section class="wrap hero" aria-labelledby="titulo">
+    <div class="hero-text">
+      <p class="eyebrow">Lista de compras compartilhada</p>
+      <h1 id="titulo">Uma lista.<br /><em>Até 10 pessoas.</em><br />Zero esquecimentos.</h1>
+      <p class="lede">O que um adiciona aparece na hora no celular de todos. O que alguém pega no mercado some da lista de todos. Chame quem faz compras com você por um link.</p>
+      <div class="get-row">
+        <div class="badges">
+          <a class="badge" data-store="ios" href="https://apps.apple.com/br/app/mercadojunto/id6822913739" data-goatcounter-click="loja-app-store-topo" data-goatcounter-title="App Store (topo)"><img src="assets/img/badge-app-store.svg" alt="Baixar na App Store" width="144" height="48" /></a>
+          <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dsite" data-goatcounter-click="loja-google-play-topo" data-goatcounter-title="Google Play (topo)"><img src="assets/img/badge-google-play.png" alt="Disponível no Google Play" width="162" height="48" /></a>
+          <p class="also also-ios">Também para <a href="https://apps.apple.com/br/app/mercadojunto/id6822913739">iPhone</a></p>
+          <p class="also also-android">Também para <a href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dsite">Android</a></p>
+        </div>
+        <div class="qr-card">
+          <img src="assets/img/qr-baixar.svg" alt="QR code que abre a loja do celular (mercadojunto.com.br/baixar)" width="104" height="104" />
+          <p><strong>Está no computador?</strong>Aponte a câmera do celular. O código abre a loja certa.</p>
+        </div>
       </div>
+      <ul class="trust">
+        <li>Grátis</li><li>Sem anúncios</li><li>Sem assinatura</li><li>iPhone e Android</li>
+      </ul>
+      <button class="video-link" type="button" data-open-video><span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>Ver o app em 30 segundos</button>
     </div>
     <div class="hero-art">
-      <div class="hero-blob"></div>
-      <div class="hero-icon">
-        <svg viewBox="0 0 100 100" width="100%" height="100%">
-          <rect width="100" height="100" fill="#2f6b3d"/>
-          <text x="50" y="62" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="900" fill="#f4ecdc" letter-spacing="-2">mj</text>
-          <rect x="22" y="74" width="56" height="2.6" rx="1.3" fill="#f0b94a"/>
-          <circle cx="32" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="68" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="55.5" cy="32" r="3" fill="#f0b94a"/>
-          <path d="M55.5 29 Q57 27 58.5 28" stroke="#f4ecdc" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <div class="chip chip-1">
-        <span class="chip-dot">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M5 12l5 5L20 7" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        Leite integral <span class="qty">2L</span><span class="by">Ana</span>
-      </div>
-      <div class="chip chip-2">
-        <span class="chip-dot">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M5 12l5 5L20 7" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        Pão francês <span class="qty">500g</span><span class="by">Bruno</span>
-      </div>
-      <div class="chip chip-3">
-        <span class="chip-dot">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M5 12l5 5L20 7" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        Tomate <span class="qty">x4</span><span class="by">Camila</span>
-      </div>
+      <div class="phone phone-back"><img src="assets/img/telas/desfazer.webp" alt="Lista com o aviso de item removido e o botão Desfazer" width="600" height="1301" /></div>
+      <div class="phone phone-front"><img src="assets/img/telas/lista.webp" alt="Lista de compras do MercadoJunto no iPhone" width="600" height="1301" fetchpriority="high" /></div>
     </div>
   </section>
-</div>
 
-<!-- HOW IT WORKS -->
-<section id="como-funciona" style="padding-top: 40px; padding-bottom: 40px;">
-  <div class="how">
-    <div class="section-eyebrow">Como funciona</div>
-    <h2>Três passos. Um minuto. Pronto.</h2>
-    <p class="section-lede">Sem cadastro complicado, sem senha pra esquecer, sem mensalidade. Você entra com e-mail, cria a lista e convida quem quiser — até 9 pessoas — com as permissões que quiser dar a cada uma.</p>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">01</div>
-        <div class="step-divider"></div>
-        <h3>Entre com seu e-mail</h3>
-        <p>Receba um código de 6 dígitos por e-mail. Sem senha, sem app de terceiros. Você está dentro em segundos.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <div class="step-divider"></div>
-        <h3>Crie ou entre numa lista</h3>
-        <p>Comece uma lista nova ou peça pra entrar na lista de outra pessoa pelo e-mail dela. Use sozinho ou compartilhe — você decide.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <div class="step-divider"></div>
-        <h3>Convide até 9 pessoas</h3>
-        <p>Adicione participantes pelo e-mail ou pelo WhatsApp. Defina, para cada um, se pode criar, modificar ou remover itens. As mudanças aparecem na lista de todo mundo na hora.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SCREENS -->
-<div class="wrap">
-  <section id="telas">
-    <div class="screens-header">
-      <div>
-        <div class="section-eyebrow">O app</div>
-        <h2>Feito pra ser usado entre as gôndolas.</h2>
-      </div>
-      <p class="section-lede">Pegou o item? Toque pra remover e ele some da lista de todo mundo. Adicionou? Aparece na hora pra todos os participantes. Interface enxuta, feita pra ser usada com uma mão só.</p>
-    </div>
-
-    <div class="screens-grid">
-      <!-- SCREEN 1: home / list -->
-      <div class="screen-card">
-        <div class="screen-frame">
-          <div class="screen-inner" style="background: #f7f4ec;">
-            <div class="app-bar-green">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2 12h11l2-8H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg>
-              <div class="title-row" style="justify-content: flex-start;">MercadoJunto</div>
-              <div class="right">
-                <div class="icon-with-dot">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 17c1-2 3-3 5-3s4 1 5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                  <span class="dot"></span>
-                </div>
-                <svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.5"/><circle cx="2" cy="8" r="1.5"/><circle cx="2" cy="14" r="1.5"/></svg>
-              </div>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb" style="background: #fdf3d4;">🥛</div>
-              <div class="item-text">
-                <div class="item-name">LEITE PO NINHO INTEG…</div>
-                <div class="item-brand">Nestlé Ninho</div>
-              </div>
-              <div class="item-qty">x1</div>
-              <button class="item-remove" aria-label="Remover"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb">📦</div>
-              <div class="item-text">
-                <div class="item-name">Manga Palmer</div>
-              </div>
-              <div class="item-qty">x1</div>
-              <button class="item-remove" aria-label="Remover"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb" style="background: #e9f0f7;">🥛</div>
-              <div class="item-text">
-                <div class="item-name">Leite em pó desnatad…</div>
-                <div class="item-brand">La Serenísima</div>
-              </div>
-              <div class="item-qty">x2</div>
-              <button class="item-remove" aria-label="Remover"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb">🍞</div>
-              <div class="item-text">
-                <div class="item-name">Pão francês</div>
-                <div class="item-brand">Padaria</div>
-              </div>
-              <div class="item-qty">500g</div>
-              <button class="item-remove" aria-label="Remover"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb">🥚</div>
-              <div class="item-text">
-                <div class="item-name">Ovo caipira</div>
-                <div class="item-brand">Korin</div>
-              </div>
-              <div class="item-qty">x12</div>
-              <button class="item-remove" aria-label="Remover"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-            </div>
-            <div class="fab-pill">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-              Adicionar
-            </div>
-          </div>
-        </div>
-        <div class="screen-label">
-          <div class="num">i.</div>
-          <h4>Sua lista, ao vivo</h4>
-          <p>Pegou o produto? Toque no botão vermelho e ele some da lista de todo mundo. Adicionou algo? Aparece na hora pra todos os participantes.</p>
-        </div>
-      </div>
-
-      <!-- SCREEN 2: search -->
-      <div class="screen-card center">
-        <div class="screen-frame">
-          <div class="screen-inner" style="background: #f7f4ec;">
-            <div class="app-bar-green">
-              <svg class="back" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <div class="title-row">Buscar produto</div>
-              <div style="width: 18px;"></div>
-            </div>
-            <div class="scr2-heading">O que você precisa?</div>
-            <div class="scr2-sub">Digite o nome do produto e veja as opções disponíveis.</div>
-            <div class="scr2-input">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" style="color: var(--forest);"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              Ex: leite integral, sabão e…
-            </div>
-            <div class="scr2-btn-primary">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              Buscar
-            </div>
-            <div class="scr2-btn-outline">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2 12h11l2-8H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Cadastrar manualmente
-            </div>
-            <div class="scr2-section">Adicionados recentemente</div>
-            <div class="list-card">
-              <div class="item-thumb" style="background: #e9f0f7;">🥛</div>
-              <div class="item-text">
-                <div class="item-name">Leite em pó desnatad…</div>
-                <div class="item-brand">La Serenísima</div>
-              </div>
-              <div class="add-btn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb">📦</div>
-              <div class="item-text">
-                <div class="item-name">Manga Palmer</div>
-              </div>
-              <div class="add-btn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
-            </div>
-            <div class="list-card">
-              <div class="item-thumb" style="background: #fdf3d4;">🥛</div>
-              <div class="item-text">
-                <div class="item-name">LEITE PO NINHO INTEG…</div>
-                <div class="item-brand">Nestlé Ninho</div>
-              </div>
-              <div class="add-btn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
-            </div>
-          </div>
-        </div>
-        <div class="screen-label">
-          <div class="num">ii.</div>
-          <h4>Encontre rápido</h4>
-          <p>Milhares de produtos via Open Food Facts. Ou tire uma foto e cadastre você mesmo.</p>
-        </div>
-      </div>
-
-      <!-- SCREEN 3: sharing -->
-      <div class="screen-card">
-        <div class="screen-frame">
-          <div class="screen-inner" style="background: #f7f4ec;">
-            <div class="app-bar-green">
-              <svg class="back" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <div class="title-row">Compartilhamento</div>
-              <div style="width: 18px;"></div>
-            </div>
-            <div class="share-status">
-              <div class="share-status-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 17c1-2 3-3 5-3s4 1 5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </div>
-              <div class="share-status-text">Você é o administrador</div>
-              <div class="share-status-sub">Convide até 9 participantes</div>
-              <div class="share-status-count">4 / 10 PESSOAS</div>
-            </div>
-
-            <div class="share-section-label" style="padding-top: 4px;">Participantes</div>
-
-            <div class="member-row">
-              <div class="member-avatar admin">A</div>
-              <div class="member-info">
-                <div class="member-name">você (admin)</div>
-                <div class="perm-row">
-                  <span class="perm-pill admin">Administrador</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="member-row">
-              <div class="member-avatar">B</div>
-              <div class="member-info">
-                <div class="member-name"><!--email_off-->bruno@email.com<!--/email_off--></div>
-                <div class="perm-row">
-                  <span class="perm-pill">Criar</span>
-                  <span class="perm-pill">Modificar</span>
-                  <span class="perm-pill">Remover</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="member-row">
-              <div class="member-avatar">C</div>
-              <div class="member-info">
-                <div class="member-name"><!--email_off-->camila@email.com<!--/email_off--></div>
-                <div class="perm-row">
-                  <span class="perm-pill">Criar</span>
-                  <span class="perm-pill off">Modificar</span>
-                  <span class="perm-pill off">Remover</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="member-row">
-              <div class="member-avatar">D</div>
-              <div class="member-info">
-                <div class="member-name"><!--email_off-->diego@email.com<!--/email_off--></div>
-                <div class="perm-row">
-                  <span class="perm-pill off">Criar</span>
-                  <span class="perm-pill off">Modificar</span>
-                  <span class="perm-pill off">Remover</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="invite-btn">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-              Convidar por e-mail
-            </div>
-            <div class="invite-share">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M20 4L4 11l6 2 2 6 8-15z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              Compartilhar pelo WhatsApp
-            </div>
-          </div>
-        </div>
-        <div class="screen-label">
-          <div class="num">iii.</div>
-          <h4>Quem entra e o que pode fazer</h4>
-          <p>Convide até 9 pessoas pelo e-mail ou WhatsApp. Defina, por pessoa, se pode criar, modificar ou remover itens.</p>
-        </div>
-      </div>
+  <!-- COMO FUNCIONA -->
+  <section class="wrap how" id="como-funciona" aria-labelledby="titulo-como">
+    <div class="how-box">
+      <p class="eyebrow">Como funciona</p>
+      <h2 class="section-title" id="titulo-como">Três passos. Um minuto. Pronto.</h2>
+      <ol class="steps">
+        <li><div class="step-num" aria-hidden="true">01</div><h3>Entre com seu e-mail</h3><p>Você recebe um código de 6 dígitos. Sem senha para lembrar.</p></li>
+        <li><div class="step-num" aria-hidden="true">02</div><h3>Crie a sua lista</h3><p>Ou peça para entrar na lista de outra pessoa. Também dá para usar sozinho.</p></li>
+        <li><div class="step-num" aria-hidden="true">03</div><h3>Chame quem compra com você</h3><p>Mande o link pelo WhatsApp. A pessoa toca, pede para entrar e você aprova. Até 9 pessoas.</p></li>
+      </ol>
     </div>
   </section>
-</div>
 
-
-<!-- POR QUE É GRÁTIS -->
-<div class="wrap">
-  <section id="por-que" style="padding-bottom: 40px;">
-    <div class="story">
+  <!-- O APP -->
+  <section class="screens" aria-labelledby="titulo-app">
+    <div class="wrap screens-head">
       <div>
-        <div class="section-eyebrow">Por que é grátis</div>
-        <h2>Feito por uma pessoa. Sem empresa por trás.</h2>
+        <p class="eyebrow">O app</p>
+        <h2 class="section-title" id="titulo-app">Feito pra ser usado entre as gôndolas.</h2>
+      </div>
+      <p>Telas de verdade, do app que está nas lojas. Funciona com uma mão só, até sem internet.</p>
+    </div>
+    <div class="wrap wrap-scroll">
+      <ul class="screen-grid">
+        <li><div class="phone"><img src="assets/img/telas/lista.webp" alt="Lista compartilhada com produtos e fotos" width="600" height="1301" loading="lazy" /></div><h3>Sua lista, ao vivo</h3><p>O que um adiciona aparece na hora no celular de todos.</p></li>
+        <li><div class="phone"><img src="assets/img/telas/desfazer.webp" alt="Item removido da lista, com o botão Desfazer" width="600" height="1301" loading="lazy" /></div><h3>Pegou? Some para todos</h3><p>Um toque tira o item da lista de todo mundo. Errou? É só desfazer.</p></li>
+        <li><div class="phone"><img src="assets/img/telas/convite.webp" alt="Janela do convite para entrar na lista de outra pessoa" width="600" height="1301" loading="lazy" /></div><h3>Chame por um link</h3><p>A pessoa toca no link, pede para entrar e você aprova.</p></li>
+        <li><div class="phone"><img src="assets/img/telas/busca.webp" alt="Resultados da busca de produtos, com foto e marca" width="600" height="1301" loading="lazy" /></div><h3>Busque ou tire uma foto</h3><p>Milhares de produtos com foto e marca. Ou cadastre o seu com uma foto.</p></li>
+        <li><div class="phone"><img src="assets/img/telas/permissoes.webp" alt="Tela Gerenciar lista, com as permissões de cada pessoa" width="600" height="1301" loading="lazy" /></div><h3>Você decide quem edita</h3><p>Para cada pessoa: criar, modificar ou remover itens.</p></li>
+      </ul>
+      <p class="swipe-hint">Arraste para o lado para ver as outras telas.</p>
+    </div>
+  </section>
+
+  <!-- POR QUE É GRÁTIS -->
+  <section class="wrap story" aria-labelledby="titulo-gratis">
+    <div class="story-box">
+      <div>
+        <p class="eyebrow">Por que é grátis</p>
+        <h2 class="section-title" id="titulo-gratis">Feito por uma pessoa. Sem empresa por trás.</h2>
       </div>
       <div>
-        <p>O Mercado Junto foi criado por uma pessoa só, sem fins comerciais, para resolver um problema de quase toda casa: a lista do mercado que se perde no meio das conversas do grupo da família.</p>
-        <p>Por isso ele não tem anúncios, não tem assinatura e não vende dados. A ideia é simples: um app bem feito, que ajude quem faz as compras junto.</p>
-        <ul class="pledges">
-          <li>Sem anúncios</li>
-          <li>Sem assinatura</li>
-          <li>Sem venda de dados</li>
-        </ul>
+        <p>O MercadoJunto foi criado por uma pessoa, por hobby e sem fins comerciais, para resolver um problema de quase toda casa: a lista do mercado que se perde no grupo da família.</p>
+        <p>Por isso não tem anúncios, não tem assinatura e não vende dados. E os números de uso são públicos.</p>
+        <ul class="pills"><li>Sem anúncios</li><li>Sem assinatura</li><li>Sem venda de dados</li></ul>
+        <a class="arrow-link" href="transparencia/">Veja os números no painel de transparência →</a>
       </div>
     </div>
   </section>
-</div>
 
-<!-- PERGUNTAS -->
-<div class="wrap">
-  <section id="perguntas" style="padding-top: 60px; padding-bottom: 40px;">
-    <div class="section-eyebrow">Perguntas</div>
-    <h2>Perguntas frequentes</h2>
-    <div class="faq-list">
-      <details>
-        <summary>É grátis mesmo?</summary>
-        <p>Sim. Não tem anúncios, não tem assinatura e não tem compras dentro do app. Os seus dados não são usados para publicidade nem vendidos.</p>
-      </details>
-      <details>
-        <summary>Preciso criar uma senha?</summary>
-        <p>Não. Você digita o seu e-mail e recebe um código de 6 dígitos, que vale por 10 minutos. Se o e-mail não aparecer, confira as pastas Spam e Promoções.</p>
-      </details>
-      <details>
-        <summary>Funciona entre iPhone e Android?</summary>
-        <p>Sim. O app é o mesmo nas duas plataformas, e uma pessoa com iPhone e outra com Android usam a mesma lista.</p>
-      </details>
-      <details>
-        <summary>Quantas pessoas podem usar a mesma lista?</summary>
-        <p>Até 10: quem cria a lista, que é o administrador, e até 9 participantes. Cada pessoa participa de uma lista por vez. Também dá para usar sozinho.</p>
-      </details>
-      <details>
-        <summary>Posso escolher o que cada pessoa pode fazer?</summary>
-        <p>Sim. O administrador define, para cada participante, se ele pode adicionar, modificar e remover itens. Dá até para deixar alguém só olhando a lista.</p>
-      </details>
-      <details>
-        <summary>Quem vê a minha lista?</summary>
-        <p>Só os participantes que o administrador aceitou ou convidou. O e-mail de cada participante fica visível para os outros da mesma lista.</p>
-      </details>
-      <details>
-        <summary>Funciona sem internet?</summary>
-        <p>Sim. Você continua usando a lista, e as alterações são enviadas quando a conexão volta. Só as fotos de produtos precisam de internet.</p>
-      </details>
-      <details>
-        <summary>Quem pode usar?</summary>
-        <p>Qualquer pessoa com 18 anos ou mais. O app não é destinado a menores de 18 anos.</p>
-      </details>
-      <details>
-        <summary>Como excluo minha conta?</summary>
-        <p>No app, no menu de três pontos, toque em "Excluir conta". A exclusão é imediata. Veja o que é apagado em <a href="excluir-conta-e-dados.html">Excluir conta e dados</a>.</p>
-      </details>
+  <!-- PERGUNTAS -->
+  <section class="wrap faq" id="perguntas" aria-labelledby="titulo-perguntas">
+    <p class="eyebrow">Perguntas</p>
+    <h2 class="section-title" id="titulo-perguntas">Perguntas frequentes</h2>
+    <div class="faq-cols">
+      <div>
+          <details>
+            <summary>É grátis mesmo?</summary>
+            <p>Sim. Não tem anúncios, não tem assinatura e não tem compras dentro do app. Os seus dados não são usados para publicidade nem vendidos.</p>
+          </details>
+          <details>
+            <summary>Preciso criar uma senha?</summary>
+            <p>Não. Você digita o seu e-mail e recebe um código de 6 dígitos, que vale por 10 minutos. Se o e-mail não aparecer, confira as pastas Spam e Promoções.</p>
+          </details>
+          <details>
+            <summary>Funciona entre iPhone e Android?</summary>
+            <p>Sim. O app é o mesmo nas duas plataformas, e uma pessoa com iPhone e outra com Android usam a mesma lista.</p>
+          </details>
+          <details>
+            <summary>Quantas pessoas podem usar a mesma lista?</summary>
+            <p>Até 10: quem cria a lista, que é o administrador, e até 9 participantes. Cada pessoa participa de uma lista por vez. Também dá para usar sozinho.</p>
+          </details>
+          <details>
+            <summary>Como chamo alguém para a minha lista?</summary>
+            <p>No menu ⋮, toque em Convidar para a lista e mande o link pelo WhatsApp ou outro app. A pessoa toca no link, o app abre pronto para pedir a entrada e você aprova. Quem ainda não tem o app vai para a página de download. Também dá para convidar pelo e-mail.</p>
+          </details>
+          <details>
+            <summary>Já tenho uma lista e fui convidado. E agora?</summary>
+            <p>Cada pessoa participa de uma lista por vez. Ao tocar no convite, o app mostra o que vai acontecer antes de você confirmar: se você está sozinho na sua lista, ela é apagada; se participa da lista de outra pessoa, você sai dela e o pedido é enviado; se administra uma lista com outras pessoas, primeiro encerre a sua em Gerenciar lista.</p>
+          </details>
+      </div>
+      <div>
+          <details>
+            <summary>Posso escolher o que cada pessoa pode fazer?</summary>
+            <p>Sim. O administrador define, para cada participante, se ele pode criar, modificar e remover itens. Dá até para deixar alguém só olhando a lista.</p>
+          </details>
+          <details>
+            <summary>Quem vê a minha lista?</summary>
+            <p>Só os participantes que o administrador aceitou ou convidou. O e-mail de cada participante fica visível para os outros da mesma lista.</p>
+          </details>
+          <details>
+            <summary>Funciona sem internet?</summary>
+            <p>Sim. Você continua usando a lista, e as alterações são enviadas quando a conexão volta. Só as fotos de produtos precisam de internet.</p>
+          </details>
+          <details>
+            <summary>Quem pode usar?</summary>
+            <p>Qualquer pessoa com 18 anos ou mais. O app não é destinado a menores de 18 anos.</p>
+          </details>
+          <details>
+            <summary>Como excluo minha conta?</summary>
+            <p>No app, no menu de três pontos, toque em "Excluir conta". A exclusão é imediata. Veja o que é apagado em <a href="excluir-conta-e-dados.html">Excluir conta e dados</a>.</p>
+          </details>
+      </div>
     </div>
   </section>
-</div>
 
-<!-- DOWNLOAD -->
-<div class="wrap">
-  <section id="download" class="download">
-    <div class="section-eyebrow">Baixar</div>
-    <h2>Comece ho<span style="font-family: Georgia, 'Times New Roman', serif;">j</span>e. <span style="color: var(--forest);">Grátis, sem anúncios.</span></h2>
-    <p class="section-lede">Disponível para Android e iPhone. Sem anúncios, sem assinatura, sem captura de dados além do necessário. Use sozinho ou compartilhe com até 9 pessoas.</p>
-    <div class="store-badges">
-    <a href="https://play.google.com/store/apps/details?id=com.mercadojunto.app" class="play-badge" data-store="android" target="_blank" rel="noopener">
-      <svg class="play-icon" viewBox="0 0 32 32" fill="none">
-        <path d="M5 4l16 12L5 28V4z" fill="#34A853"/>
-        <path d="M5 4l16 12-3 2.5L5 4z" fill="#4285F4"/>
-        <path d="M5 28l13-9.5 3 2.5L5 28z" fill="#EA4335"/>
-        <path d="M21 16l5 3.5-3 2-2-2v-3.5z" fill="#FBBC04"/>
-      </svg>
-      <div class="play-text">
-        <div class="small">DISPONÍVEL NO</div>
-        <div class="big">Google Play</div>
+  <!-- BAIXAR -->
+  <section class="wrap cta" id="baixar" aria-labelledby="titulo-baixar">
+    <div class="cta-box">
+      <div>
+        <h2 id="titulo-baixar">Comece hoje. Grátis, sem anúncios.</h2>
+        <p>Para iPhone e Android. Use sozinho ou com até 9 pessoas.</p>
       </div>
-    </a>
-    <a href="https://apps.apple.com/br/app/id6822913739" class="play-badge" data-store="ios" target="_blank" rel="noopener">
-      <svg class="play-icon" viewBox="0 0 24 24" fill="#fff"><path d="M16.37 12.62c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.71-4.13zM13.79 4.98c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.27.68-3 1.54-.66.76-1.23 1.98-1.08 3.15 1.14.09 2.31-.58 3.02-1.44z"></path></svg>
-      <div class="play-text">
-        <div class="small">BAIXAR NA</div>
-        <div class="big">App Store</div>
+      <div class="cta-get">
+        <div class="badges">
+          <a class="badge" data-store="ios" href="https://apps.apple.com/br/app/mercadojunto/id6822913739" data-goatcounter-click="loja-app-store-fim" data-goatcounter-title="App Store (fim)"><img src="assets/img/badge-app-store.svg" alt="Baixar na App Store" width="144" height="48" /></a>
+          <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dsite" data-goatcounter-click="loja-google-play-fim" data-goatcounter-title="Google Play (fim)"><img src="assets/img/badge-google-play.png" alt="Disponível no Google Play" width="162" height="48" /></a>
+          <p class="also also-ios">Também para <a href="https://apps.apple.com/br/app/mercadojunto/id6822913739">iPhone</a></p>
+          <p class="also also-android">Também para <a href="https://play.google.com/store/apps/details?id=com.mercadojunto.app&amp;referrer=utm_source%3Dsite">Android</a></p>
+        </div>
+        <div class="cta-qr"><img src="assets/img/qr-baixar.svg" alt="QR code para baixar o app" width="116" height="116" loading="lazy" /></div>
       </div>
-    </a>
-    </div>
-    <div class="qr-block">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" role="img" aria-label="QR code para abrir o site no celular" class="qr-svg"><path fill="#fbf7ef" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1a2a23" d="M2 2.5h7m3 0h3m2 0h1m1 0h3m2 0h7m-29 1h1m5 0h1m2 0h2m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m4 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h3m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h7m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h3m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h1m3 0h1m2 0h4m-21 1h1m2 0h1m1 0h2m1 0h2m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1m-24 1h1m3 0h1m2 0h1m1 0h1m1 0h3m2 0h1m4 0h2m2 0h1m2 0h1m-28 1h1m2 0h1m1 0h3m3 0h2m2 0h2m1 0h1m3 0h1m1 0h3m-28 1h1m4 0h1m1 0h1m4 0h2m12 0h2m-28 1h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h4m2 0h1m1 0h2m-27 1h2m4 0h3m1 0h3m2 0h1m1 0h3m-22 1h1m5 0h1m2 0h1m4 0h1m3 0h1m2 0h3m1 0h4m-29 1h3m2 0h1m2 0h1m3 0h3m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m-28 1h2m4 0h2m1 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m1 0h1m2 0h3m1 0h1m2 0h1m-29 1h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h2m1 0h2m2 0h2m-27 1h1m2 0h1m1 0h2m1 0h3m2 0h1m1 0h1m1 0h2m6 0h2m-29 1h1m2 0h2m1 0h3m1 0h7m1 0h7m1 0h1m-19 1h2m3 0h1m2 0h1m2 0h2m3 0h1m1 0h3m-29 1h7m3 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m3 0h5m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m2 0h2m1 0h5m-25 1h1m1 0h3m1 0h1m1 0h1m9 0h2m2 0h6m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h3m4 0h1m4 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h3m4 0h1m-28 1h7m1 0h1m1 0h3m3 0h2m2 0h1m1 0h2m1 0h1m1 0h1"/></svg>
-      <p><strong>Está no computador?</strong> Aponte a câmera do celular para o código e baixe o app direto no aparelho.</p>
     </div>
   </section>
-</div>
 
-<div class="wrap">
-  <footer>
-    <div style="display:flex; align-items:center; gap: 12px;">
-      <div class="brand-icon" style="width: 28px; height: 28px; border-radius: 7px;">
-        <svg viewBox="0 0 100 100" width="28" height="28">
-          <rect width="100" height="100" fill="#2f6b3d"/>
-          <text x="50" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="900" fill="#f4ecdc" letter-spacing="-2">mj</text>
-          <rect x="22" y="74" width="56" height="2.6" rx="1.3" fill="#f0b94a"/>
-          <circle cx="32" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="68" cy="82" r="3.5" fill="#f0b94a"/>
-          <circle cx="55.5" cy="32" r="3" fill="#f0b94a"/>
-        </svg>
-      </div>
-      <span>© 2026 Mercado Junto <span class="site-note">· Este site conta visitas de forma anônima, sem cookies.</span></span>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="assets/img/icone-96.png" alt="" width="26" height="26" loading="lazy" />
+      <span>© 2026 MercadoJunto · Este site conta visitas de forma anônima, sem cookies.</span>
     </div>
-    <div class="footer-links">
+    <nav class="footer-links" aria-label="Rodapé">
       <a href="#" data-mailto-u="suporte" data-mailto-d="mercadojunto.com.br">suporte&#64;mercadojunto.com.br</a>
       <a href="termos-e-privacidade.html">Termos e Privacidade (LGPD)</a>
       <a href="excluir-conta-e-dados.html">Excluir conta e dados</a>
-    </div>
-  </footer>
-</div>
+      <a href="imprensa/">Imprensa</a>
+      <a href="transparencia/">Transparência</a>
+    </nav>
+  </div>
+</footer>
 
-<style>
-  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-
-  /* ---- VIDEO MODAL ---- */
-  .video-modal {
-    position: fixed;
-    inset: 0;
-    background: rgba(10, 20, 14, 0.85);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    z-index: 9000;
-    padding: 24px;
-    opacity: 0;
-    transition: opacity 200ms ease;
-  }
-  .video-modal.open {
-    display: flex;
-    opacity: 1;
-  }
-  .video-modal-inner {
-    position: relative;
-    width: 100%;
-    max-width: min(420px, calc(100vw - 48px), calc((100vh - 80px) * 0.5625));
-    aspect-ratio: 9 / 16;
-    border-radius: 24px;
-    overflow: hidden;
-    background: #000;
-    box-shadow: 0 40px 80px -20px rgba(0,0,0,0.6);
-    transform: scale(0.96);
-    transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .video-modal.open .video-modal-inner { transform: scale(1); }
-  .video-modal video {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    background: #000;
-  }
-  .video-close {
-    position: absolute;
-    top: -52px;
-    right: 0;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.2);
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: background 120ms;
-    padding: 0;
-  }
-  .video-close:hover { background: rgba(255,255,255,0.2); }
-  @media (max-width: 600px) {
-    .video-close {
-      top: 8px;
-      right: 8px;
-      background: rgba(0,0,0,0.5);
-    }
-  }
-</style>
-
-<!-- VIDEO MODAL -->
-<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Vídeo de divulgação do Mercado Junto">
-  <div class="video-modal-inner">
-    <button class="video-close" id="video-close" type="button" aria-label="Fechar vídeo">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-    </button>
-    <video id="promo-video" playsinline controls preload="none" poster="og-image.png">
-      <source src="mercado-junto.mp4" type="video/mp4" />
-      Seu navegador não consegue reproduzir este vídeo. <a href="mercado-junto.mp4" style="color:#f0b94a;">Baixar o arquivo</a>.
+<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Vídeo do MercadoJunto">
+  <div class="video-box">
+    <button class="video-close" type="button" aria-label="Fechar vídeo"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <video controls playsinline preload="none" poster="assets/img/previa-poster.jpg" width="592" height="1282">
+      <source src="mercadojunto-previa.mp4" type="video/mp4" />
+      Seu navegador não consegue mostrar o vídeo. <a href="mercadojunto-previa.mp4">Baixar o vídeo</a>.
     </video>
   </div>
 </div>
 
-
-<script>
-  // ---- Video modal ----
-  (function () {
-    var modal = document.getElementById('video-modal');
-    var video = document.getElementById('promo-video');
-    var openBtn = document.getElementById('open-video-btn');
-    var closeBtn = document.getElementById('video-close');
-
-    function openModal(e) {
-      if (e) e.preventDefault();
-      modal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      // small delay so the transition runs
-      setTimeout(function () {
-        try { video.currentTime = 0; video.play(); } catch (err) {}
-      }, 80);
-    }
-    function closeModal() {
-      modal.classList.remove('open');
-      document.body.style.overflow = '';
-      try { video.pause(); } catch (err) {}
-    }
-
-    if (openBtn) openBtn.addEventListener('click', openModal);
-    if (closeBtn) closeBtn.addEventListener('click', closeModal);
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
-    });
-  })();
-
-  (function () {
-    var toast;
-    function showToast(target) {
-      if (!toast) {
-        toast = document.createElement('div');
-        toast.style.cssText = [
-          'position:fixed',
-          'z-index:9999',
-          'padding:7px 12px',
-          'background:#1a2a23',
-          'color:#f4ecdc',
-          'font:500 12px/1.2 Inter, system-ui, sans-serif',
-          'letter-spacing:0.2px',
-          'border-radius:8px',
-          'box-shadow:0 4px 14px rgba(0,0,0,0.18)',
-          'pointer-events:none',
-          'opacity:0',
-          'transform:translate(-50%, -100%) translateY(4px)',
-          'transition:opacity 160ms ease, transform 160ms ease',
-          'white-space:nowrap'
-        ].join(';');
-        toast.textContent = 'E-mail copiado';
-        document.body.appendChild(toast);
-      }
-      var r = target.getBoundingClientRect();
-      toast.style.left = (r.left + r.width / 2) + 'px';
-      toast.style.top = (r.top - 6) + 'px';
-      // force reflow then animate in
-      void toast.offsetWidth;
-      toast.style.opacity = '1';
-      toast.style.transform = 'translate(-50%, -100%) translateY(0)';
-      clearTimeout(toast._timer);
-      toast._timer = setTimeout(function () {
-        toast.style.opacity = '0';
-        toast.style.transform = 'translate(-50%, -100%) translateY(4px)';
-      }, 1600);
-    }
-
-    document.querySelectorAll('a[data-mailto-u]').forEach(function (a) {
-      var email = a.dataset.mailtoU + '@' + a.dataset.mailtoD;
-      a.href = 'mailto:' + email + (a.dataset.mailtoQ || '');
-      if (a.hasAttribute('data-mailto-nocopy')) return;
-      a.addEventListener('click', function () {
-        // Copy in parallel; mailto: still fires if a client is configured.
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(email).then(function () {
-            showToast(a);
-          }).catch(function () {});
-        }
-      });
-    });
-
-  })();
-</script>
-
+<script src="assets/site.js?v=20261205" defer></script>
 <!-- Contador de visitas anônimo, sem cookies (GoatCounter) -->
 <script data-goatcounter="https://mercadojunto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

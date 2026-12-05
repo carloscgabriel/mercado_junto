@@ -1,0 +1,162 @@
+/* MercadoJunto — fontes, cabeçalho e rodapé comuns a todas as páginas do site
+   (inclusive Termos e Excluir conta, que têm o próprio estilo para o texto). */
+
+/* ---------- Fontes (hospedadas no próprio site) ---------- */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/fraunces-latin.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/fraunces-latin-italic.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/inter-latin.woff2) format('woff2');
+}
+/* O J/j da Fraunces desce da linha e parece torto: nos títulos, só essas
+   duas letras vêm da Gelasio (o resto continua Fraunces). */
+@font-face {
+  font-family: 'MJ J';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/gelasio-j.woff2) format('woff2');
+  unicode-range: U+004A, U+006A;
+}
+@font-face {
+  font-family: 'MJ J';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/gelasio-j-italic.woff2) format('woff2');
+  unicode-range: U+004A, U+006A;
+}
+
+/* ---------- Base ---------- */
+:root {
+  --forest: #2f6b3d;
+  --deep:   #1f4a2a;
+  --pine:   #13351f;
+  --cream:  #f4ecdc;
+  --paper:  #fbf7ef;
+  --bone:   #ece4d2;
+  --line:   #e3dac6;
+  --sun:    #f0b94a;
+  --ink:    #1a2a23;
+  --muted:  #5a6b60;
+  --text:   #3d4d43;
+  --serif:  'MJ J', 'Fraunces', Georgia, serif;
+  --sans:   'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 50;
+  background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 12px; color: #fff; }
+
+/* ---------- Cabeçalho ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(251, 247, 239, 0.94);
+  -webkit-backdrop-filter: saturate(1.2) blur(8px);
+  backdrop-filter: saturate(1.2) blur(8px);
+  border-bottom: 1px solid #ece4d2;
+}
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 68px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.3px;
+}
+.brand:hover { color: var(--ink); }
+.brand img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+.site-nav { display: flex; align-items: center; gap: 28px; }
+.site-nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
+.site-nav a[aria-current="page"] { font-weight: 700; }
+.site-nav a.nav-cta {
+  background: var(--forest);
+  color: var(--paper);
+  font-weight: 600;
+  padding: 11px 20px;
+  border-radius: 999px;
+}
+.site-nav a.nav-cta:hover { background: var(--deep); color: var(--paper); }
+.menu-btn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: var(--bone);
+  border-radius: 12px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+/* ---------- Rodapé ---------- */
+.site-footer { border-top: 1px solid #ece4d2; margin-top: 16px; }
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  padding-bottom: 40px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.footer-brand { display: flex; align-items: center; gap: 10px; }
+.footer-brand img { width: 26px; height: 26px; border-radius: 7px; display: block; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.footer-links a { color: var(--forest); }
+
+@media (max-width: 760px) {
+  .site-header .wrap { padding: 0 20px; }
+  .menu-btn { display: inline-flex; }
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 20px 20px;
+    background: var(--paper);
+    border-bottom: 1px solid #ece4d2;
+    box-shadow: 0 16px 24px rgba(19, 53, 31, 0.08);
+  }
+  .site-header.menu-open .site-nav { display: flex; }
+  .site-nav a { padding: 14px 4px; font-size: 16px; border-bottom: 1px solid #ece4d2; }
+  .site-nav a.nav-cta { margin-top: 14px; text-align: center; border-bottom: 0; }
+  .site-footer .wrap { flex-direction: column; align-items: flex-start; padding: 28px 20px 40px; }
+  .footer-links { flex-direction: column; gap: 14px; }
+}
