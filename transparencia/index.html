@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Transparência — MercadoJunto</title>
-<meta name="description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<meta name="description" content="Os números de uso do MercadoJunto, abertos: contas, quem usou o app, listas com 2 ou mais pessoas, produtos e buscas. Atualizados toda noite." />
 <link rel="canonical" href="https://mercadojunto.com.br/transparencia/" />
 <meta name="theme-color" content="#2f6b3d" />
 <link rel="icon" href="../favicon.ico" sizes="48x48" />
@@ -16,20 +16,20 @@
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:url" content="https://mercadojunto.com.br/transparencia/" />
 <meta property="og:title" content="Transparência — MercadoJunto" />
-<meta property="og:description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<meta property="og:description" content="Os números de uso do MercadoJunto, abertos: contas, quem usou o app, listas com 2 ou mais pessoas, produtos e buscas. Atualizados toda noite." />
 <meta property="og:image" content="https://mercadojunto.com.br/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="MercadoJunto: uma lista de compras para até 10 pessoas, com a tela do app no celular." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Transparência — MercadoJunto" />
-<meta name="twitter:description" content="Os números de uso do MercadoJunto, abertos: contas, pessoas ativas, listas com 2 ou mais pessoas e o trabalho do servidor. Atualizados uma vez por dia." />
+<meta name="twitter:description" content="Os números de uso do MercadoJunto, abertos: contas, quem usou o app, listas com 2 ou mais pessoas, produtos e buscas. Atualizados toda noite." />
 <meta name="twitter:image" content="https://mercadojunto.com.br/og-image.jpg" />
 
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="../assets/comum.css?v=20261207a" />
-<link rel="stylesheet" href="../assets/site.css?v=20261207a" />
+<link rel="stylesheet" href="../assets/comum.css?v=20261210a" />
+<link rel="stylesheet" href="../assets/site.css?v=20261210a" />
 <script>
   // Marca o aparelho no <html> (os-ios, os-android ou os-desktop) para mostrar a loja certa.
   (function () {
@@ -39,6 +39,7 @@
     document.documentElement.classList.add(c);
   })();
 </script>
+<link rel="preconnect" href="https://docs.google.com" crossorigin />
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -63,37 +64,119 @@
   <section class="wrap page-head">
     <p class="eyebrow">Transparência</p>
     <h1>Os números do app, abertos.</h1>
-    <p>Quantas pessoas usam o MercadoJunto, quantas listas têm mais de uma pessoa e como anda o servidor. Atualizado uma vez por dia, à noite.</p>
+    <p>Quantas pessoas usam o MercadoJunto e quantas listas são de fato compartilhadas, desde a divulgação do app, em 31 de outubro de 2026.</p>
+    <p class="tp-ate" data-ate>Atualizados toda noite</p>
   </section>
 
-  <section class="wrap" aria-label="Painel de números">
-    <div class="panel-tabs" role="group" aria-label="Página do painel">
-      <button type="button" class="panel-tab" aria-pressed="true" data-panel-page="tEnnC" data-h="960">Resumo</button>
-      <button type="button" class="panel-tab" aria-pressed="false" data-panel-page="p_d13inxnw9d" data-h="900">Detalhes por dia</button>
-    </div>
-    <div class="panel-box">
-      <iframe id="painel" src="https://datastudio.google.com/embed/reporting/94e46cd6-a987-4c19-945c-d21f933ea163/page/tEnnC" title="Painel de transparência do MercadoJunto (Data Studio)" loading="lazy" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
-    </div>
-    <p class="panel-note">O período pode ser mudado no topo do painel. No celular, role dentro do painel para ver tudo. Se ele não carregar, <a href="https://datastudio.google.com/reporting/94e46cd6-a987-4c19-945c-d21f933ea163" rel="noopener">abra o painel em outra aba</a>.</p>
-  </section>
+  <div id="tp" class="tp" data-inicio="2026-10-31" data-csv="https://docs.google.com/spreadsheets/d/e/2PACX-1vTa4bnbVeL629CRlaUa2DeGLCZMh3gr7Q3WoSLrRUjF38EuWWxogOJzz6zUHB5PMNctPV3CBrsdD5q6/pub?gid=906951396&amp;single=true&amp;output=csv">
+    <div class="wrap"><p class="tp-aviso" data-aviso hidden>Não foi possível carregar os números agora. Tente de novo em alguns minutos.</p></div>
 
-  <section class="wrap explain">
+    <section class="wrap tp-destaque" aria-labelledby="tp-t-destaque">
+      <div class="tp-destaque-box">
+        <div class="tp-destaque-txt">
+          <p class="eyebrow">O número que mais importa</p>
+          <p class="tp-num-grande" data-num="listas_2mais">—</p>
+          <h2 id="tp-t-destaque">listas com 2 ou mais pessoas</h2>
+          <p>Listas usadas por mais de uma pessoa: é para isso que o MercadoJunto existe.</p>
+        </div>
+        <div class="tp-chart" data-chart="listas" data-titulo="Listas por dia"></div>
+      </div>
+    </section>
+
+    <section class="wrap tp-numeros" aria-label="Números de hoje">
+      <dl class="tp-fatos">
+        <div><dt>Contas</dt><dd data-num="cadastrados">—</dd></div>
+        <div><dt>Usaram nos últimos 7 dias</dt><dd data-num="ativos_7d">—</dd></div>
+        <div><dt>Usaram nos últimos 30 dias</dt><dd data-num="ativos_30d">—</dd></div>
+        <div><dt>Listas</dt><dd data-num="listas">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap tp-cards" aria-label="Gráficos">
+      <article class="tp-card">
+        <h2>Quem usa o app</h2>
+        <p>Contas e quem abriu o app nos últimos 7 e 30 dias, dia a dia.</p>
+        <div class="tp-chart" data-chart="pessoas" data-titulo="Quem usa o app"></div>
+      </article>
+      <article class="tp-card">
+        <h2>Contas novas</h2>
+        <p><strong data-total="novos_cadastros">—</strong> desde <span data-desde="novos_cadastros">31 de outubro de 2026</span></p>
+        <div class="tp-chart" data-chart="cadastros" data-titulo="Contas novas"></div>
+      </article>
+      <article class="tp-card">
+        <h2>Produtos nas listas</h2>
+        <p><strong data-total="adicionados">—</strong> adicionados e <strong data-total="removidos">—</strong> removidos desde <span data-desde="adicionados">31 de outubro de 2026</span></p>
+        <div class="tp-chart" data-chart="produtos" data-titulo="Produtos adicionados e removidos"></div>
+      </article>
+      <article class="tp-card">
+        <h2>Buscas de produtos</h2>
+        <p><strong data-total="buscas">—</strong> desde <span data-desde="buscas">27 de novembro de 2026</span>, quando passaram a ser medidas</p>
+        <div class="tp-chart" data-chart="buscas" data-titulo="Buscas de produtos"></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="wrap explain" aria-label="Como ler os números">
     <div>
-      <h2>O que entra</h2>
-      <p>Só totais: contas, pessoas ativas, listas, listas com 2 ou mais pessoas, produtos adicionados e removidos, buscas, uso por iPhone e Android e o trabalho do servidor.</p>
+      <h2>Como é contado</h2>
+      <p>Toda noite, uma rotina soma o uso do dia e esta página se atualiza sozinha. “Usaram” são as pessoas que abriram o app no período. Contas e listas excluídas saem da contagem.</p>
+    </div>
+    <div>
+      <h2>Antes de 12 de novembro</h2>
+      <p>A contagem diária começou em 12 de novembro. Nos dias anteriores, contas e listas foram calculadas pelas datas de criação; quem usou o app e as listas com 2 ou mais pessoas não têm registro, e essas linhas começam em 12 de novembro.</p>
     </div>
     <div>
       <h2>O que fica de fora</h2>
-      <p>Qualquer dado pessoal: e-mails, listas e itens de cada pessoa. Também ficam de fora os termos buscados e as contas da família e de revisão das lojas.</p>
-    </div>
-    <div>
-      <h2>O número que mais importa</h2>
-      <p>Listas com 2 ou mais pessoas: listas usadas por mais de uma pessoa, que é para o que o app existe.</p>
+      <p>Qualquer dado pessoal: e-mails, listas e itens de cada pessoa e o que foi buscado. As contas da família do criador do app, as de revisão das lojas e as de quem pediu para ficar de fora também não entram, menos nas buscas, que não são ligadas a nenhuma conta.</p>
     </div>
   </section>
 
-  <div class="wrap"><p class="legal-note">Como os dados do app são tratados: <a href="../termos-e-privacidade.html">Termos e Privacidade (LGPD)</a>.</p></div>
+  <div class="wrap"><p class="legal-note">Como os dados do app são tratados: <a href="../termos-e-privacidade.html">Termos e Privacidade (LGPD)</a>. Os números por dia, em planilha: <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTa4bnbVeL629CRlaUa2DeGLCZMh3gr7Q3WoSLrRUjF38EuWWxogOJzz6zUHB5PMNctPV3CBrsdD5q6/pub?gid=906951396&amp;single=true&amp;output=csv" rel="noopener">baixar o CSV</a>.</p></div>
 </main>
+<script type="text/csv" id="tp-dados">
+data,cadastrados,novos_cadastros,listas,listas_2mais,ativos_7d,ativos_30d,adicionados,removidos,buscas,estimado
+2026-10-31,27,9,17,,,,11,1,,1
+2026-11-01,32,5,21,,,,21,2,,1
+2026-11-02,34,2,23,,,,2,0,,1
+2026-11-03,35,1,25,,,,3,0,,1
+2026-11-04,36,1,25,,,,0,0,,1
+2026-11-05,37,1,26,,,,4,1,,1
+2026-11-06,37,0,26,,,,0,0,,1
+2026-11-07,37,0,26,,,,0,0,,1
+2026-11-08,38,1,26,,,,0,0,,1
+2026-11-09,38,0,26,,,,2,0,,1
+2026-11-10,38,0,26,,,,0,0,,1
+2026-11-11,38,0,26,,,,1,0,,1
+2026-11-12,38,0,26,5,8,31,0,0,,
+2026-11-13,38,0,26,5,6,31,0,0,,
+2026-11-14,38,0,26,5,6,31,3,1,,
+2026-11-15,38,0,25,6,7,31,1,0,,
+2026-11-16,38,0,25,6,7,31,2,0,,
+2026-11-17,38,0,25,6,5,30,0,0,,
+2026-11-18,39,1,26,6,7,31,4,0,,
+2026-11-19,39,0,26,6,7,30,0,0,,
+2026-11-20,39,0,26,6,7,29,0,4,,
+2026-11-21,39,0,26,6,6,29,0,0,,
+2026-11-22,39,0,26,6,5,29,0,0,,
+2026-11-23,39,0,26,6,4,29,0,0,,
+2026-11-24,40,1,26,7,5,30,12,2,,
+2026-11-25,40,1,27,7,7,33,17,14,,
+2026-11-26,40,0,27,7,7,33,3,0,,
+2026-11-27,41,1,28,7,7,33,1,0,4,
+2026-11-28,42,1,29,7,8,34,0,0,0,
+2026-11-29,47,5,30,8,13,39,45,14,1,
+2026-11-30,47,0,30,8,13,33,7,25,0,
+2026-12-01,47,0,30,8,12,29,0,15,0,
+2026-12-02,47,0,30,8,9,28,1,0,0,
+2026-12-03,48,1,31,8,10,27,4,0,32,
+2026-12-04,48,0,31,8,9,26,1,0,1,
+2026-12-05,50,2,32,9,11,28,18,19,17,
+2026-12-06,50,0,32,9,9,27,3,5,1,
+2026-12-07,51,1,33,9,9,27,4,3,7,
+2026-12-08,53,2,34,10,10,28,5,2,6,
+2026-12-09,54,2,35,11,12,30,0,0,1,
+</script>
+<script src="../assets/transparencia.js?v=20261210a" defer></script>
 
 <footer class="site-footer">
   <div class="wrap">
@@ -110,7 +193,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/site.js?v=20261207a" defer></script>
+<script src="../assets/site.js?v=20261210a" defer></script>
 <!-- Contador de visitas anônimo, sem cookies (GoatCounter) -->
 <script data-goatcounter="https://mercadojunto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

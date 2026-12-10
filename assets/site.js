@@ -89,30 +89,6 @@
     });
   }
 
-  // ---- Painel de transparência: Resumo / Detalhes ----
-  // (no celular o Data Studio esconde a navegação entre as páginas)
-  var painel = document.getElementById('painel');
-  if (painel) {
-    var tabs = document.querySelectorAll('[data-panel-page]');
-    var base = painel.getAttribute('src').replace(/[^/]+$/, '');
-    var fit = function (tab) {
-      // No celular, a altura vem do CSS (o painel rola por dentro).
-      var mobile = window.matchMedia('(max-width: 760px)').matches;
-      painel.style.height = mobile ? '' : tab.getAttribute('data-h') + 'px';
-    };
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
-        painel.setAttribute('src', base + tab.getAttribute('data-panel-page'));
-        fit(tab);
-      });
-    });
-    window.addEventListener('resize', function () {
-      var cur = document.querySelector('[data-panel-page][aria-pressed="true"]');
-      if (cur) fit(cur);
-    });
-  }
-
   // ---- Vídeo ----
   var modal = document.getElementById('video-modal');
   if (modal) {
