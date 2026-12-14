@@ -137,6 +137,13 @@
 .footer-brand img { width: 26px; height: 26px; border-radius: 7px; display: block; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 12px 22px; }
 .footer-links a { color: var(--forest); }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 12px;
+  border: 1px solid #ece4d2; color: var(--forest);
+}
+.footer-social a:hover, .footer-social a:focus-visible { background: #f4ecdc; color: var(--ink); }
 
 @media (max-width: 760px) {
   .site-header .wrap { padding: 0 20px; }
