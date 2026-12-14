@@ -2,8 +2,8 @@
    Lê a aba "Site" da planilha de métricas, publicada na Web como CSV (endereço em data-csv),
    e desenha os números e os gráficos em SVG. Enquanto a planilha não responde, ou se ela
    falhar, vale a cópia guardada na página quando o site foi gerado (#tp-dados).
-   Origem dos números: Monitoramento_uso.md §13 (pasta do projeto). Gerado com o build.py
-   (Divulgacao/fontes/site), que também escreve o HTML da página. */
+   Origem dos números: documentação/Operacao_manutencao.md §13, no repositório do app.
+   Este arquivo é editado direto; o HTML da página sai do build.py (03 Ferramentas/site). */
 (function () {
   'use strict';
   var raiz = document.getElementById('tp');
