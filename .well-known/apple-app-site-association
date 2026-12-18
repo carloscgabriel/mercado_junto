@@ -5,7 +5,9 @@
         "appIDs": ["3DTZTKY97P.com.mercadojunto.app"],
         "components": [
           { "/": "/c", "comment": "Convite por link (app 2.7.3)" },
-          { "/": "/c/*", "comment": "Convite por link, com barra no fim" }
+          { "/": "/c/*", "comment": "Convite por link, com barra no fim" },
+          { "/": "/mcp", "comment": "Aprovação de uma conexão do MCP (app 3.0.0)" },
+          { "/": "/mcp/*", "comment": "Aprovação do MCP, com barra no fim" }
         ]
       }
     ]
